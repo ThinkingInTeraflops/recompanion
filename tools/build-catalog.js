@@ -10,6 +10,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { apkPackageName } = require('./apk-package.js');
 
 const root = path.join(__dirname, '..');
 const SOURCES = path.join(root, 'catalog', 'sources.json');
@@ -86,6 +87,26 @@ async function main() {
     if (rel.data && !release) problems.push(`${p.id}: no releases published`);
     else if (release && release.assets.length === 0) problems.push(`${p.id}: latest release has no APK`);
 
+    // The package name comes from the APK itself; sources.json is only a fallback.
+    // Re-read it only when the release's first APK changes.
+    let packageName = p.packageName || null;
+    let packageSource = null;
+    const firstApk = release && release.assets[0];
+    if (firstApk) {
+      if (prev.packageSource === firstApk.url && prev.packageName) {
+        packageName = prev.packageName;
+        packageSource = prev.packageSource;
+      } else {
+        try {
+          packageName = await apkPackageName(firstApk.url, firstApk.size);
+          packageSource = firstApk.url;
+        } catch (err) {
+          problems.push(`${p.id}: could not read the package name from the APK (${err.message})`);
+          if (prev.packageSource && prev.packageName) packageName = prev.packageName;
+        }
+      }
+    }
+
     entries.push({
       id: p.id,
       name: p.name,
@@ -93,7 +114,9 @@ async function main() {
       kind: p.kind,
       repo: p.repo,
       homepage: `https://github.com/${p.repo}`,
-      packageName: p.packageName || null,
+      packageName,
+      // The APK the package name was read from; null means it is an unverified hint.
+      packageSource,
       // The project's own one-line description from GitHub.
       description: p.description || (info.data ? info.data.description : prev.description) || null,
       requires: p.requires || 'Your own copy of the original game. The project page explains which files it needs.',
