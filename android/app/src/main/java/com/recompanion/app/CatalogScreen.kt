@@ -278,7 +278,13 @@ private fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntry
                         Text("Installer downloaded (${fmt(context, d.file.length())}).")
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Button(onClick = { confirmInstall = true }) {
-                                Text(if (status.installed != null) "Install update" else "Install")
+                                Text(
+                                    when {
+                                        status.installed == null -> "Install"
+                                        status.installed.knownTag == release.tag -> "Reinstall"
+                                        else -> "Install update"
+                                    }
+                                )
                             }
                             OutlinedButton(onClick = { vm.deleteInstaller(entry) }) { Text("Delete installer") }
                         }

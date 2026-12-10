@@ -27,6 +27,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -230,14 +233,14 @@ private fun ConvertScreen(vm: MainViewModel, modifier: Modifier = Modifier) {
                 Text(
                     "Free space: ${fmt(context,ui.freeSpace)}. Files here are deleted if you uninstall the app.",
                     style = MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.padding(start = 48.dp),
+                    modifier = Modifier.padding(start = 36.dp),
                 )
                 RadioRow("A folder I choose", ui.useFolder, !running) {
                     if (ui.folderUri == null) pickFolder.launch(null) else vm.setUseFolder(true)
                 }
                 if (ui.useFolder) {
                     Row(
-                        modifier = Modifier.padding(start = 48.dp),
+                        modifier = Modifier.padding(start = 36.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Text(
@@ -400,16 +403,31 @@ internal fun Section(title: String, content: @Composable ColumnScope.() -> Unit)
 
 @Composable
 private fun CheckRow(label: String, checked: Boolean, enabled: Boolean, onChange: (Boolean) -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Checkbox(checked = checked, onCheckedChange = onChange, enabled = enabled)
+    // The whole row is the tap target, not just the small box.
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .toggleable(value = checked, enabled = enabled, role = Role.Checkbox, onValueChange = onChange)
+            .padding(vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Checkbox(checked = checked, onCheckedChange = null, enabled = enabled)
+        Spacer(Modifier.width(12.dp))
         Text(label)
     }
 }
 
 @Composable
 private fun RadioRow(label: String, selected: Boolean, enabled: Boolean, onClick: () -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        RadioButton(selected = selected, onClick = onClick, enabled = enabled)
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .selectable(selected = selected, enabled = enabled, role = Role.RadioButton, onClick = onClick)
+            .padding(vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        RadioButton(selected = selected, onClick = null, enabled = enabled)
+        Spacer(Modifier.width(12.dp))
         Text(label)
     }
 }
