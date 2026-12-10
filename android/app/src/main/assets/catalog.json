@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T09:13:29.232Z",
+ "generated": "2026-12-10T09:29:10.008Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -151,9 +151,9 @@
    "repo": "diasurgical/DevilutionX",
    "homepage": "https://github.com/diasurgical/DevilutionX",
    "packageName": "org.diasurgical.devilutionx",
-   "description": null,
+   "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": null,
+   "stars": 10096,
    "archived": false,
    "missing": false,
    "release": {
@@ -321,7 +321,7 @@
    "packageName": "com.joshdaniels.openmwds",
    "description": null,
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": null,
+   "stars": 97,
    "archived": false,
    "missing": false,
    "release": {
@@ -347,10 +347,10 @@
    "repo": "xyzz/openmw-android",
    "homepage": "https://github.com/xyzz/openmw-android",
    "packageName": "com.xyzz.openmw",
-   "description": null,
+   "description": "OpenMW for Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": null,
-   "archived": false,
+   "stars": 363,
+   "archived": true,
    "missing": false,
    "release": {
     "tag": "0.46.0-40",
@@ -670,9 +670,9 @@
    "repo": "Carlox33/The-Simpsons-Hit-and-Run-Android",
    "homepage": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android",
    "packageName": "com.carlox33.hitandrun",
-   "description": null,
+   "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": null,
+   "stars": 214,
    "archived": false,
    "missing": false,
    "release": {
