@@ -16,16 +16,13 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -67,7 +64,11 @@ private fun kindLabel(kind: String): String = when (kind) {
 @Composable
 internal fun EntryCard(ui: CatalogUi, entry: CatalogEntry, onClick: () -> Unit, note: String? = null) {
     val status = ui.statusOf(entry.id)
-    Card(onClick = onClick, modifier = Modifier.fillMaxWidth()) {
+    Card(
+        onClick = onClick,
+        // Coming back from a port page with a controller lands on the card you opened.
+        modifier = Modifier.fillMaxWidth().focusRing().focusWhenShown(ui.lastSelectedId == entry.id),
+    ) {
         Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(entry.name, style = MaterialTheme.typography.titleMedium)
             Text(
@@ -205,7 +206,7 @@ internal fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntr
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        TextButton(onClick = { vm.select(null) }) { Text("< Back") }
+        TextButton(onClick = { vm.select(null) }, modifier = Modifier.focusWhenShown()) { Text("< Back") }
 
         Section(entry.name) {
             Text("${entry.platform}  -  ${kindLabel(entry.kind)}", style = MaterialTheme.typography.bodySmall)

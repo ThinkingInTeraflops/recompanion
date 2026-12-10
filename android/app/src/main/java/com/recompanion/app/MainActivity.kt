@@ -8,6 +8,9 @@ import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
 import android.text.format.Formatter
+import android.view.KeyEvent
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.graphics.RectangleShape
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
@@ -32,7 +35,6 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CircularProgressIndicator
@@ -40,13 +42,11 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -74,6 +74,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        if (savedInstanceState == null) openFromNotification(intent)
         setContent {
             AppTheme { AppRoot(vm, catalogVm) }
         }
@@ -86,12 +87,49 @@ class MainActivity : ComponentActivity() {
         vm.refreshExtracted()
         catalogVm.refreshStatus()
     }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        openFromNotification(intent)
+    }
+
+    /** An update notification carries the port it is about: open that port's page. */
+    private fun openFromNotification(intent: Intent?) {
+        intent?.getStringExtra(EXTRA_ENTRY)?.let { catalogVm.select(it) }
+    }
+
+    /**
+     * Controller buttons. The D-pad and left stick already move focus; this adds
+     * A = select, B = back, and L1 / R1 = previous / next tab.
+     */
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        when (event.keyCode) {
+            KeyEvent.KEYCODE_BUTTON_A -> return super.dispatchKeyEvent(event.withKey(KeyEvent.KEYCODE_DPAD_CENTER))
+            KeyEvent.KEYCODE_BUTTON_B -> return super.dispatchKeyEvent(event.withKey(KeyEvent.KEYCODE_BACK))
+            KeyEvent.KEYCODE_BUTTON_L1, KeyEvent.KEYCODE_BUTTON_R1 -> {
+                if (event.action == KeyEvent.ACTION_DOWN && event.repeatCount == 0) {
+                    catalogVm.stepTab(if (event.keyCode == KeyEvent.KEYCODE_BUTTON_L1) -1 else 1)
+                }
+                return true
+            }
+        }
+        return super.dispatchKeyEvent(event)
+    }
+
+    private fun KeyEvent.withKey(code: Int) =
+        KeyEvent(downTime, eventTime, action, code, repeatCount, metaState, deviceId, scanCode, flags, source)
+
+    companion object {
+        const val EXTRA_ENTRY = "entry"
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun AppRoot(vm: MainViewModel, catalogVm: CatalogViewModel) {
-    var tab by rememberSaveable { mutableIntStateOf(0) }
+    val tab = catalogVm.tab.intValue
+    val screens = rememberSaveableStateHolder()
+    val gamepad = remember { gamepadConnected() }
     val catalog by catalogVm.ui.collectAsState()
     val selected = catalog.selectedId?.let { catalog.entry(it) }
     val tabs = listOf("New", "Browse", "My Library", "Convert")
@@ -104,10 +142,18 @@ private fun AppRoot(vm: MainViewModel, catalogVm: CatalogViewModel) {
                         Tab(
                             selected = tab == index,
                             // Tapping a tab also leaves any open port page.
-                            onClick = { tab = index; catalogVm.select(null) },
+                            onClick = { catalogVm.showTab(index) },
+                            modifier = Modifier.focusRing(RectangleShape),
                             text = { Text(title, maxLines = 1) },
                         )
                     }
+                }
+                if (gamepad) {
+                    Text(
+                        "L1 / R1: switch tabs   A: select   B: back",
+                        style = MaterialTheme.typography.labelSmall,
+                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+                    )
                 }
             }
         },
@@ -115,11 +161,16 @@ private fun AppRoot(vm: MainViewModel, catalogVm: CatalogViewModel) {
         val modifier = Modifier.padding(padding)
         when {
             // A port's page opens over whichever tab it was tapped from.
-            selected != null -> EntryDetail(catalogVm, catalog, selected, onConvert = { catalogVm.select(null); tab = 3 }, modifier = modifier)
-            tab == 0 -> HomeScreen(catalogVm, catalog, modifier)
-            tab == 1 -> BrowseScreen(catalogVm, catalog, modifier)
-            tab == 2 -> LibraryScreen(catalogVm, catalog, modifier)
-            else -> ConvertScreen(vm, modifier)
+            selected != null -> EntryDetail(catalogVm, catalog, selected, onConvert = { catalogVm.showTab(3) }, modifier = modifier)
+            // Each tab keeps its scroll position while a port page or another tab is showing.
+            else -> screens.SaveableStateProvider("tab$tab") {
+                when (tab) {
+                    0 -> HomeScreen(catalogVm, catalog, modifier)
+                    1 -> BrowseScreen(catalogVm, catalog, modifier)
+                    2 -> LibraryScreen(catalogVm, catalog, modifier)
+                    else -> ConvertScreen(vm, modifier)
+                }
+            }
         }
     }
     CatalogMessages(catalogVm, catalog)
@@ -421,6 +472,7 @@ private fun CheckRow(label: String, checked: Boolean, enabled: Boolean, onChange
     Row(
         modifier = Modifier
             .fillMaxWidth()
+            .focusRing()
             .toggleable(value = checked, enabled = enabled, role = Role.Checkbox, onValueChange = onChange)
             .padding(vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -436,6 +488,7 @@ private fun RadioRow(label: String, selected: Boolean, enabled: Boolean, onClick
     Row(
         modifier = Modifier
             .fillMaxWidth()
+            .focusRing()
             .selectable(selected = selected, enabled = enabled, role = Role.RadioButton, onClick = onClick)
             .padding(vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,

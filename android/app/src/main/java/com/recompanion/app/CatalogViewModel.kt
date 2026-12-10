@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.lifecycle.AndroidViewModel
 import com.recompanion.app.catalog.FolderScanner
 import com.recompanion.app.catalog.PortMatch
@@ -60,6 +61,9 @@ data class CatalogUi(
     val scanning: Boolean = false,
     val scanSeen: Int = 0,
     val scan: ScanResult? = null,
+    /** The port page opened most recently, so controller focus can return to its card. */
+    val lastSelectedId: String? = null,
+    val notifyUpdates: Boolean = false,
 ) {
     /** Game files from the last scan that could be used with this port. */
     fun filesFor(entryId: String): List<ScannedFile> =
@@ -122,7 +126,11 @@ class CatalogViewModel(application: Application) : AndroidViewModel(application)
     private val installer = Installer(application)
     private val prefs = application.getSharedPreferences("catalog", Context.MODE_PRIVATE)
     private val _ui = MutableStateFlow(
-        CatalogUi(favorites = prefs.getStringSet(PREF_FAVORITES, emptySet())!!.toSet(), canRefresh = repository.canRefresh)
+        CatalogUi(
+            favorites = prefs.getStringSet(PREF_FAVORITES, emptySet())!!.toSet(),
+            canRefresh = repository.canRefresh,
+            notifyUpdates = UpdateWorker.isEnabled(application),
+        )
     )
     val ui: StateFlow<CatalogUi> = _ui
     private var poller: Job? = null
@@ -163,7 +171,27 @@ class CatalogViewModel(application: Application) : AndroidViewModel(application)
     fun setQuery(text: String) = _ui.update { it.copy(query = text) }
     fun setPlatform(platform: String?) = _ui.update { it.copy(platform = platform) }
     fun setView(view: ViewFilter) = _ui.update { it.copy(view = view) }
-    fun select(id: String?) = _ui.update { it.copy(selectedId = id) }
+    fun select(id: String?) = _ui.update { it.copy(selectedId = id, lastSelectedId = id ?: it.lastSelectedId) }
+
+    /** The tab being shown. Lives here so the activity can switch tabs from controller buttons. */
+    val tab = mutableIntStateOf(0)
+
+    fun showTab(index: Int) {
+        tab.intValue = index.coerceIn(0, TAB_COUNT - 1)
+        _ui.update { it.copy(selectedId = null, lastSelectedId = null) }
+    }
+
+    /** Shoulder buttons: step one tab left or right, wrapping around. */
+    fun stepTab(by: Int) = showTab((tab.intValue + by + TAB_COUNT) % TAB_COUNT)
+
+    // ------------------------------------------------------------ update notifications
+
+    fun setNotifyUpdates(enabled: Boolean) {
+        UpdateWorker.setEnabled(getApplication(), enabled)
+        _ui.update { it.copy(notifyUpdates = enabled) }
+    }
+
+    fun checkUpdatesNow() = UpdateWorker.checkNow(getApplication())
     fun clearMessage() = _ui.update { it.copy(message = null) }
 
     fun toggleFavorite(id: String) {
@@ -308,9 +336,10 @@ class CatalogViewModel(application: Application) : AndroidViewModel(application)
         _ui.update { it.copy(scanFolder = folder, scanFolderLabel = StorageInfo.treeLabel(folder), scan = result) }
     }
 
-    private companion object {
-        const val PREF_FAVORITES = "favorites"
-        const val PREF_SCAN_FOLDER = "scan_folder"
-        const val PREF_SCAN_RESULT = "scan_result"
+    companion object {
+        const val TAB_COUNT = 4
+        private const val PREF_FAVORITES = "favorites"
+        private const val PREF_SCAN_FOLDER = "scan_folder"
+        private const val PREF_SCAN_RESULT = "scan_result"
     }
 }

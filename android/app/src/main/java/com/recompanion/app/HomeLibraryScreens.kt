@@ -13,13 +13,16 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
+import android.Manifest
+import android.os.Build
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.semantics.Role
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -79,6 +82,10 @@ internal fun LibraryScreen(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifi
     val pickFolder = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         if (uri != null) vm.setScanFolder(uri)
     }
+    val askNotifications = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        // Turn the check on either way; the section explains if Android is still blocking notifications.
+        vm.setNotifyUpdates(true)
+    }
     val installed = ui.installedEntries
     val favorites = ui.entries.filter { it.id in ui.favorites && ui.statusOf(it.id).installed == null }
 
@@ -105,6 +112,40 @@ internal fun LibraryScreen(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifi
         if (favorites.isNotEmpty()) {
             Section("Favorites") {
                 favorites.forEach { entry -> EntryCard(ui, entry, onClick = { vm.select(entry.id) }) }
+            }
+        }
+
+        Section("Update notifications") {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .focusRing()
+                    .toggleable(value = ui.notifyUpdates, role = Role.Switch, onValueChange = { on ->
+                        if (on && Build.VERSION.SDK_INT >= 33 && !UpdateWorker.canNotify(context)) {
+                            askNotifications.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        } else {
+                            vm.setNotifyUpdates(on)
+                        }
+                    })
+                    .padding(vertical = 6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text("Tell me when an installed port has an update", modifier = Modifier.weight(1f))
+                Switch(checked = ui.notifyUpdates, onCheckedChange = null)
+            }
+            Text(
+                "Checks the catalog about twice a day when the device is online. It only notifies you. Nothing is downloaded or installed until you choose to.",
+                style = MaterialTheme.typography.bodySmall,
+            )
+            if (ui.notifyUpdates) {
+                if (!UpdateWorker.canNotify(context)) {
+                    Text(
+                        "Notifications for Recompanion are turned off in Android's settings, so nothing will show until you allow them there.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error,
+                    )
+                }
+                OutlinedButton(onClick = vm::checkUpdatesNow) { Text("Check now") }
             }
         }
 

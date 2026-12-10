@@ -42,3 +42,15 @@ own installer. Catalog code: `catalog/Catalog.kt`, `catalog/Installer.kt`, `Cata
 - It refuses to start if the destination doesn't have that much free (plus a 100 MB margin), and warns if less than 1 GB would be left.
 - "App storage" is `Android/data/com.recompanion.app/files/extracted`. It needs no permission and is removed on uninstall.
 - A cancelled or failed extraction into app storage is cleaned up. In a user-picked folder the partial files stay, and the app says so.
+
+## Controller support
+
+The whole app works with a gamepad or D-pad: D-pad / left stick moves the highlight,
+**A** selects, **B** goes back, **L1 / R1** switch tabs.
+
+## Update notifications
+
+Off by default. Turn on "Tell me when an installed port has an update" in My Library and the
+app checks the catalog about every 12 hours (WorkManager, online only) and posts one
+notification per new release of a port you installed through the app. It never downloads or
+installs anything by itself.
