@@ -17,6 +17,20 @@ const SOURCES = path.join(root, 'catalog', 'sources.json');
 const OUTPUT = path.join(root, 'catalog', 'catalog.json');
 const ASSET_COPY = path.join(root, 'android', 'app', 'src', 'main', 'assets', 'catalog.json');
 
+// File types a game from each platform usually comes in, for the app's folder scan.
+const PLATFORM_EXTENSIONS = {
+  'N64': ['z64', 'n64', 'v64'],
+  'SNES': ['sfc', 'smc'],
+  'GBA': ['gba'],
+  'Game Boy': ['gb', 'gbc'],
+  'PlayStation': ['bin', 'cue', 'iso', 'img', 'chd', 'pbp'],
+  'GameCube': ['iso', 'gcm', 'rvz', 'ciso'],
+  'Wii': ['iso', 'wbfs', 'rvz'],
+  'Xbox 360': ['iso', 'xex', 'zar'],
+  'Switch': ['nsp', 'xci'],
+  'PC': [],
+};
+
 let rateLimited = false;
 let requests = 0;
 
@@ -121,6 +135,15 @@ async function main() {
       description: p.description || (info.data ? info.data.description : prev.description) || null,
       requires: p.requires || 'Your own copy of the original game. The project page explains which files it needs.',
       stars: info.data ? info.data.stargazers_count : (prev.stars ?? null),
+      // When the project's repository was created: lets the app tell a new port from an update.
+      createdAt: info.data ? info.data.created_at : (prev.createdAt ?? null),
+      // How the app's folder scan recognises the user's own copy of the game.
+      match: {
+        extensions: p.extensions || PLATFORM_EXTENSIONS[p.platform] || [],
+        keywords: p.keywords || [],
+        files: (p.files || []).map(f => f.toLowerCase()),
+        sha1: (p.sha1 || []).map(h => h.toLowerCase()),
+      },
       archived: info.data ? info.data.archived : (prev.archived ?? false),
       missing: Boolean(info.error === 'not found' || rel.error === 'not found'),
       release,

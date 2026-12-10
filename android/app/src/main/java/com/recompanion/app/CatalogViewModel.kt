@@ -2,7 +2,19 @@ package com.recompanion.app
 
 import android.app.Application
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
+import com.recompanion.app.catalog.FolderScanner
+import com.recompanion.app.catalog.PortMatch
+import com.recompanion.app.catalog.ScanResult
+import com.recompanion.app.catalog.ScannedFile
+import com.recompanion.app.data.StorageInfo
+import kotlinx.coroutines.isActive
+import org.json.JSONArray
+import org.json.JSONObject
+import java.time.Duration
+import java.time.Instant
 import androidx.lifecycle.viewModelScope
 import com.recompanion.app.catalog.ApkAsset
 import com.recompanion.app.catalog.CatalogEntry
@@ -43,7 +55,41 @@ data class CatalogUi(
     val freeSpace: Long = 0,
     val installersSize: Long = 0,
     val message: String? = null,
+    val scanFolder: Uri? = null,
+    val scanFolderLabel: String? = null,
+    val scanning: Boolean = false,
+    val scanSeen: Int = 0,
+    val scan: ScanResult? = null,
 ) {
+    /** Game files from the last scan that could be used with this port. */
+    fun filesFor(entryId: String): List<ScannedFile> =
+        scan?.matched?.filter { file -> file.matches.any { it.entryId == entryId } }.orEmpty()
+
+    fun entry(id: String): CatalogEntry? = entries.firstOrNull { it.id == id }
+
+    /** Ports with a release in the last seven days, newest first. */
+    fun newThisWeek(now: Instant = Instant.now()): List<CatalogEntry> =
+        byReleaseDate().filter { (_, at) -> Duration.between(at, now).toDays() < 7 }.map { it.first }
+
+    /** The most recent releases older than a week, to keep the landing page useful in a quiet week. */
+    fun earlierReleases(now: Instant = Instant.now(), limit: Int = 8): List<CatalogEntry> =
+        byReleaseDate().filter { (_, at) -> Duration.between(at, now).toDays() >= 7 }.take(limit).map { it.first }
+
+    private fun byReleaseDate(): List<Pair<CatalogEntry, Instant>> =
+        entries.mapNotNull { e ->
+            val at = e.release?.publishedAt?.let { runCatching { Instant.parse(it) }.getOrNull() } ?: return@mapNotNull null
+            e to at
+        }.sortedByDescending { it.second }
+
+    /** True when the project itself (not just this release) appeared in the last 30 days. */
+    fun isNewPort(entry: CatalogEntry, now: Instant = Instant.now()): Boolean {
+        val created = entry.createdAt?.let { runCatching { Instant.parse(it) }.getOrNull() } ?: return false
+        return Duration.between(created, now).toDays() < 30
+    }
+
+    val installedEntries: List<CatalogEntry> get() = entries.filter { statusOf(it.id).installed != null }
+    val updates: List<CatalogEntry> get() = entries.filter { hasUpdate(it) }
+
     val platforms: List<String> get() = entries.map { it.platform }.distinct().sorted()
 
     fun statusOf(id: String): EntryStatus = status[id] ?: EntryStatus()
@@ -80,8 +126,11 @@ class CatalogViewModel(application: Application) : AndroidViewModel(application)
     )
     val ui: StateFlow<CatalogUi> = _ui
     private var poller: Job? = null
+    private val scanner = FolderScanner(application.contentResolver)
+    private var scanJob: Job? = null
 
     init {
+        restoreScan()
         viewModelScope.launch {
             try {
                 val (catalog, origin) = withContext(Dispatchers.IO) { repository.loadLocal() }
@@ -175,7 +224,93 @@ class CatalogViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    // ------------------------------------------------------------ folder scan
+
+    /** The user picked a folder: remember it and scan it. */
+    fun setScanFolder(uri: Uri) {
+        val app = getApplication<Application>()
+        runCatching { app.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+        prefs.edit().putString(PREF_SCAN_FOLDER, uri.toString()).remove(PREF_SCAN_RESULT).apply()
+        _ui.update { it.copy(scanFolder = uri, scanFolderLabel = StorageInfo.treeLabel(uri), scan = null) }
+        rescan()
+    }
+
+    fun rescan() {
+        val folder = _ui.value.scanFolder ?: return
+        if (scanJob?.isActive == true) return
+        val rules = _ui.value.entries.filter { !it.match.isEmpty }.associate { it.id to it.match }
+        _ui.update { it.copy(scanning = true, scanSeen = 0) }
+        scanJob = viewModelScope.launch(Dispatchers.IO) {
+            try {
+                val result = scanner.scan(
+                    folder, rules,
+                    onProgress = { seen -> _ui.update { it.copy(scanSeen = seen) } },
+                    isCancelled = { !isActive },
+                )
+                if (isActive) {
+                    saveScan(result)
+                    _ui.update { it.copy(scan = result) }
+                }
+            } catch (e: Exception) {
+                _ui.update { it.copy(message = "The folder could not be scanned. Pick it again from My Library.") }
+            } finally {
+                _ui.update { it.copy(scanning = false) }
+            }
+        }
+    }
+
+    fun cancelScan() {
+        scanJob?.cancel()
+    }
+
+    fun forgetScan() {
+        scanJob?.cancel()
+        prefs.edit().remove(PREF_SCAN_FOLDER).remove(PREF_SCAN_RESULT).apply()
+        _ui.update { it.copy(scanFolder = null, scanFolderLabel = null, scan = null) }
+    }
+
+    private fun saveScan(result: ScanResult) {
+        val files = JSONArray()
+        for (f in result.matched) {
+            val matches = JSONArray()
+            for (m in f.matches) matches.put(JSONObject().put("id", m.entryId).put("exact", m.exact))
+            files.put(JSONObject().put("name", f.name).put("folder", f.folder).put("size", f.size).put("matches", matches))
+        }
+        val json = JSONObject().put("matched", files).put("unmatched", result.unmatched)
+            .put("filesSeen", result.filesSeen).put("truncated", result.truncated)
+        prefs.edit().putString(PREF_SCAN_RESULT, json.toString()).apply()
+    }
+
+    /** Brings back the last scan so the library isn't empty after restarting the app. */
+    private fun restoreScan() {
+        val app = getApplication<Application>()
+        val folder = prefs.getString(PREF_SCAN_FOLDER, null)?.let(Uri::parse) ?: return
+        if (app.contentResolver.persistedUriPermissions.none { it.uri == folder && it.isReadPermission }) return
+        val result = prefs.getString(PREF_SCAN_RESULT, null)?.let { text ->
+            runCatching {
+                val json = JSONObject(text)
+                val files = json.getJSONArray("matched")
+                ScanResult(
+                    matched = (0 until files.length()).map { i ->
+                        val f = files.getJSONObject(i)
+                        val ms = f.getJSONArray("matches")
+                        ScannedFile(
+                            f.getString("name"), f.optString("folder"), f.optLong("size"),
+                            (0 until ms.length()).map { j -> ms.getJSONObject(j).let { PortMatch(it.getString("id"), it.optBoolean("exact")) } },
+                        )
+                    },
+                    unmatched = json.optInt("unmatched"),
+                    filesSeen = json.optInt("filesSeen"),
+                    truncated = json.optBoolean("truncated"),
+                )
+            }.getOrNull()
+        }
+        _ui.update { it.copy(scanFolder = folder, scanFolderLabel = StorageInfo.treeLabel(folder), scan = result) }
+    }
+
     private companion object {
         const val PREF_FAVORITES = "favorites"
+        const val PREF_SCAN_FOLDER = "scan_folder"
+        const val PREF_SCAN_RESULT = "scan_result"
     }
 }

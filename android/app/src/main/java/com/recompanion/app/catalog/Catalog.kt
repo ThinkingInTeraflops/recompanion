@@ -39,6 +39,10 @@ data class CatalogEntry(
     /** True when the port needs the romfs/exefs that the Convert tab produces. */
     val needsNsp: Boolean,
     val release: Release?,
+    /** When the project's repository was created (ISO date-time), if known. */
+    val createdAt: String? = null,
+    /** How the folder scan recognises the game this port needs. */
+    val match: MatchRule = MatchRule(),
 )
 
 data class Catalog(val generated: String?, val entries: List<CatalogEntry>)
@@ -46,6 +50,9 @@ data class Catalog(val generated: String?, val entries: List<CatalogEntry>)
 enum class CatalogOrigin { BUNDLED, SAVED, FRESH }
 
 private fun JSONObject.str(key: String): String? = if (isNull(key)) null else optString(key)
+
+private fun JSONObject.strings(key: String): List<String> =
+    optJSONArray(key)?.let { a -> (0 until a.length()).map { a.optString(it).lowercase() } } ?: emptyList()
 
 object CatalogParser {
     fun parse(text: String): Catalog {
@@ -87,6 +94,21 @@ object CatalogParser {
                 archived = o.optBoolean("archived", false),
                 needsNsp = o.optBoolean("needsNsp", false),
                 release = release,
+                createdAt = o.str("createdAt"),
+                match = o.optJSONObject("match")?.let { m ->
+                    MatchRule(
+                        extensions = m.strings("extensions"),
+                        keywords = m.optJSONArray("keywords")?.let { groups ->
+                            (0 until groups.length()).mapNotNull { g ->
+                                groups.optJSONArray(g)?.let { words ->
+                                    (0 until words.length()).map { words.optString(it).lowercase() }
+                                }
+                            }
+                        } ?: emptyList(),
+                        files = m.strings("files"),
+                        sha1 = m.strings("sha1"),
+                    )
+                } ?: MatchRule(),
             )
         }
         return Catalog(root.str("generated"), entries)
@@ -98,13 +120,17 @@ class CatalogRepository(private val context: Context) {
 
     /** The newest catalog already on the device: the last successful download, else the bundled one. */
     fun loadLocal(): Pair<Catalog, CatalogOrigin> {
-        if (saved.exists()) {
-            runCatching { CatalogParser.parse(saved.readText()) }
-                .onSuccess { return it to CatalogOrigin.SAVED }
-        }
-        val bundled = context.assets.open("catalog.json").use { it.readBytes().toString(Charsets.UTF_8) }
-        return CatalogParser.parse(bundled) to CatalogOrigin.BUNDLED
+        val bundled = CatalogParser.parse(
+            context.assets.open("catalog.json").use { it.readBytes().toString(Charsets.UTF_8) }
+        )
+        val downloaded = if (saved.exists()) runCatching { CatalogParser.parse(saved.readText()) }.getOrNull() else null
+        // After an app update the bundled catalog can be newer than the last download.
+        return if (downloaded != null && !downloaded.isOlderThan(bundled)) downloaded to CatalogOrigin.SAVED
+        else bundled to CatalogOrigin.BUNDLED
     }
+
+    /** "generated" is an ISO date-time, so plain text comparison orders it correctly. */
+    private fun Catalog.isOlderThan(other: Catalog): Boolean = (generated ?: "") < (other.generated ?: "")
 
     val canRefresh: Boolean get() = Config.CATALOG_URL.startsWith("https://")
 
@@ -134,6 +160,9 @@ class CatalogRepository(private val context: Context) {
                 throw IOException("The downloaded catalog could not be read.")
             }
             if (catalog.entries.isEmpty()) throw IOException("The downloaded catalog is empty.")
+            // Never go backwards: keep what we have if the server's copy is older.
+            val local = loadLocal().first
+            if (catalog.isOlderThan(local)) return local
             saved.writeText(text)
             return catalog
         } finally {

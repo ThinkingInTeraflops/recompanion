@@ -92,23 +92,37 @@ class MainActivity : ComponentActivity() {
 @Composable
 private fun AppRoot(vm: MainViewModel, catalogVm: CatalogViewModel) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    val catalog by catalogVm.ui.collectAsState()
+    val selected = catalog.selectedId?.let { catalog.entry(it) }
+    val tabs = listOf("New", "Browse", "My Library", "Convert")
     Scaffold(
         topBar = {
             Column {
                 TopAppBar(title = { Text("Recompanion") })
                 TabRow(selectedTabIndex = tab) {
-                    Tab(selected = tab == 0, onClick = { tab = 0 }, text = { Text("Browse") })
-                    Tab(selected = tab == 1, onClick = { tab = 1 }, text = { Text("Convert NSP") })
+                    tabs.forEachIndexed { index, title ->
+                        Tab(
+                            selected = tab == index,
+                            // Tapping a tab also leaves any open port page.
+                            onClick = { tab = index; catalogVm.select(null) },
+                            text = { Text(title, maxLines = 1) },
+                        )
+                    }
                 }
             }
         },
     ) { padding ->
-        if (tab == 0) {
-            CatalogScreen(catalogVm, onConvert = { tab = 1 }, modifier = Modifier.padding(padding))
-        } else {
-            ConvertScreen(vm, Modifier.padding(padding))
+        val modifier = Modifier.padding(padding)
+        when {
+            // A port's page opens over whichever tab it was tapped from.
+            selected != null -> EntryDetail(catalogVm, catalog, selected, onConvert = { catalogVm.select(null); tab = 3 }, modifier = modifier)
+            tab == 0 -> HomeScreen(catalogVm, catalog, modifier)
+            tab == 1 -> BrowseScreen(catalogVm, catalog, modifier)
+            tab == 2 -> LibraryScreen(catalogVm, catalog, modifier)
+            else -> ConvertScreen(vm, modifier)
         }
     }
+    CatalogMessages(catalogVm, catalog)
 }
 
 @Composable

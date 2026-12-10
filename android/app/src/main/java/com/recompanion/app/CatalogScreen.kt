@@ -44,18 +44,9 @@ import com.recompanion.app.catalog.DownloadState
 
 private const val DOWNLOAD_MARGIN = 100L * 1024 * 1024
 
+/** Messages from the catalog side (failed update, install problems), shown over any tab. */
 @Composable
-internal fun CatalogScreen(vm: CatalogViewModel, onConvert: () -> Unit, modifier: Modifier = Modifier) {
-    val ui by vm.ui.collectAsState()
-    val selected = ui.entries.firstOrNull { it.id == ui.selectedId }
-
-    if (selected != null) {
-        BackHandler { vm.select(null) }
-        EntryDetail(vm, ui, selected, onConvert, modifier)
-    } else {
-        EntryList(vm, ui, modifier)
-    }
-
+internal fun CatalogMessages(vm: CatalogViewModel, ui: CatalogUi) {
     ui.message?.let { message ->
         AlertDialog(
             onDismissRequest = vm::clearMessage,
@@ -72,8 +63,43 @@ private fun kindLabel(kind: String): String = when (kind) {
     else -> "Port"
 }
 
+/** One port in a list. [note] replaces the usual status badge, e.g. "New port". */
 @Composable
-private fun EntryList(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifier) {
+internal fun EntryCard(ui: CatalogUi, entry: CatalogEntry, onClick: () -> Unit, note: String? = null) {
+    val status = ui.statusOf(entry.id)
+    Card(onClick = onClick, modifier = Modifier.fillMaxWidth()) {
+        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text(entry.name, style = MaterialTheme.typography.titleMedium)
+            Text(
+                "${entry.platform}  -  ${kindLabel(entry.kind)}" +
+                    (entry.release?.let { "  -  ${it.tag} (${it.date})" } ?: ""),
+                style = MaterialTheme.typography.bodySmall,
+            )
+            val badges = listOfNotNull(
+                note,
+                when {
+                    status.download is DownloadState.Running -> "Downloading..."
+                    ui.hasUpdate(entry) -> "Update available"
+                    status.installed != null -> "Installed"
+                    status.download is DownloadState.Ready -> "Downloaded, not installed"
+                    entry.id in ui.favorites -> "Favorite"
+                    else -> null
+                },
+                if (ui.filesFor(entry.id).isNotEmpty()) "You have this game" else null,
+            )
+            if (badges.isNotEmpty()) {
+                Text(
+                    badges.joinToString("  -  "),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+internal fun BrowseScreen(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val visible = ui.visible
     Column(modifier = modifier.fillMaxSize()) {
@@ -143,28 +169,7 @@ private fun EntryList(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifier) {
                 }
             }
             items(visible, key = { it.id }) { entry ->
-                val status = ui.statusOf(entry.id)
-                Card(onClick = { vm.select(entry.id) }, modifier = Modifier.fillMaxWidth()) {
-                    Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                        Text(entry.name, style = MaterialTheme.typography.titleMedium)
-                        Text(
-                            "${entry.platform}  -  ${kindLabel(entry.kind)}" +
-                                (entry.release?.let { "  -  ${it.tag} (${it.date})" } ?: ""),
-                            style = MaterialTheme.typography.bodySmall,
-                        )
-                        val badge = when {
-                            status.download is DownloadState.Running -> "Downloading..."
-                            ui.hasUpdate(entry) -> "Update available"
-                            status.installed != null -> "Installed"
-                            status.download is DownloadState.Ready -> "Downloaded, not installed"
-                            entry.id in ui.favorites -> "Favorite"
-                            else -> null
-                        }
-                        if (badge != null) {
-                            Text(badge, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
-                        }
-                    }
-                }
+                EntryCard(ui, entry, onClick = { vm.select(entry.id) })
             }
             if (ui.installersSize > 0) {
                 item {
@@ -179,7 +184,8 @@ private fun EntryList(vm: CatalogViewModel, ui: CatalogUi, modifier: Modifier) {
 }
 
 @Composable
-private fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntry, onConvert: () -> Unit, modifier: Modifier) {
+internal fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntry, onConvert: () -> Unit, modifier: Modifier) {
+    BackHandler { vm.select(null) }
     val context = LocalContext.current
     val status = ui.statusOf(entry.id)
     val release = entry.release
@@ -199,7 +205,7 @@ private fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntry
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        TextButton(onClick = { vm.select(null) }) { Text("< Back to the list") }
+        TextButton(onClick = { vm.select(null) }) { Text("< Back") }
 
         Section(entry.name) {
             Text("${entry.platform}  -  ${kindLabel(entry.kind)}", style = MaterialTheme.typography.bodySmall)
@@ -223,6 +229,28 @@ private fun EntryDetail(vm: CatalogViewModel, ui: CatalogUi, entry: CatalogEntry
                 "Recompanion only downloads the port itself. It never includes or downloads game files.",
                 style = MaterialTheme.typography.bodySmall,
             )
+            val found = ui.filesFor(entry.id)
+            if (found.isNotEmpty()) {
+                Text("Found in your scanned folder:", fontWeight = FontWeight.Medium)
+                found.forEach { file ->
+                    val exact = file.matches.any { it.entryId == entry.id && it.exact }
+                    Text(
+                        "${file.name}  (${if (exact) "exact version match" else "matched by name"})",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+                if (found.none { f -> f.matches.any { it.entryId == entry.id && it.exact } }) {
+                    Text(
+                        "A name match is a good sign, but the port may need one specific version or region of the game.",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+            } else if (ui.scan == null && !entry.match.isEmpty) {
+                Text(
+                    "Scan a folder in My Library to check whether you already have this game.",
+                    style = MaterialTheme.typography.bodySmall,
+                )
+            }
             if (entry.needsNsp) {
                 OutlinedButton(onClick = onConvert) { Text("Convert my NSP") }
             }

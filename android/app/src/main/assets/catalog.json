@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T09:50:21.302Z",
+ "generated": "2026-12-10T10:09:20.944Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -15,6 +15,22 @@
    "description": "Android Port of Banjo-Kazooie made using N64: Recompiled",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 119,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "banjo",
+      "kazooie"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -44,6 +60,23 @@
    "description": "Recompile Castlevania: Legacy of Darkness (N64) into a native executable using N64Recomp",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 12,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "castlevania",
+      "legacy",
+      "darkness"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -73,6 +106,29 @@
    "description": "Recompilation project for Castlevania: Symphony of the Night",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 58,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "bin",
+     "cue",
+     "iso",
+     "img",
+     "chd",
+     "pbp"
+    ],
+    "keywords": [
+     [
+      "symphony",
+      "night"
+     ],
+     [
+      "castlevania",
+      "sotn"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -102,6 +158,25 @@
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 367,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "bin",
+     "cue",
+     "iso",
+     "img",
+     "chd",
+     "pbp"
+    ],
+    "keywords": [
+     [
+      "crash",
+      "bandicoot"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -131,6 +206,29 @@
    "description": "A Crash Team Racing Decompilation Project - Port on Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 64,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "bin",
+     "cue",
+     "iso",
+     "img",
+     "chd",
+     "pbp"
+    ],
+    "keywords": [
+     [
+      "crash",
+      "team",
+      "racing"
+     ],
+     [
+      "ctr"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -160,6 +258,15 @@
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 10096,
+   "createdAt": null,
+   "match": {
+    "extensions": [],
+    "keywords": [],
+    "files": [
+     "diabdat.mpq"
+    ],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -189,6 +296,25 @@
    "description": "Android port of Mystical Ninja Starring Goemon via static recompilation, with RT64 Vulkan rendering. Bring your own ROM.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 19,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "goemon"
+     ],
+     [
+      "mystical",
+      "ninja"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -218,6 +344,21 @@
    "description": "An Android/Linux fork of Goldeneye-Recomp, with very WIP Ayn Thor Dual Screen support",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 70,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "xex",
+     "zar"
+    ],
+    "keywords": [
+     [
+      "goldeneye"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -247,6 +388,22 @@
    "description": "Android Port of Harvest Moon 64 made using N64: Recompiled",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 37,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "harvest",
+      "moon"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -276,6 +433,22 @@
    "description": "Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 127,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "mario",
+      "kart"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -305,6 +478,22 @@
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 785,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "wbfs",
+     "rvz"
+    ],
+    "keywords": [
+     [
+      "mario",
+      "kart"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -334,6 +523,15 @@
    "description": null,
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 97,
+   "createdAt": null,
+   "match": {
+    "extensions": [],
+    "keywords": [],
+    "files": [
+     "morrowind.esm"
+    ],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -363,6 +561,15 @@
    "description": "OpenMW for Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 363,
+   "createdAt": null,
+   "match": {
+    "extensions": [],
+    "keywords": [],
+    "files": [
+     "morrowind.esm"
+    ],
+    "sha1": []
+   },
    "archived": true,
    "missing": false,
    "release": {
@@ -392,6 +599,22 @@
    "description": "Android Port!! work in progress port of n64decomp/perfect_dark to modern platforms",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 113,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "perfect",
+      "dark"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -421,6 +644,29 @@
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 488,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "gb",
+     "gbc"
+    ],
+    "keywords": [
+     [
+      "pokemon",
+      "gold"
+     ],
+     [
+      "pokemon",
+      "silver"
+     ],
+     [
+      "pokemon",
+      "crystal"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -450,6 +696,25 @@
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 4251,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "gb",
+     "gbc"
+    ],
+    "keywords": [
+     [
+      "pokemon",
+      "red"
+     ],
+     [
+      "pokemon",
+      "blue"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -479,6 +744,25 @@
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 957,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "bin",
+     "cue",
+     "iso",
+     "img",
+     "chd",
+     "pbp"
+    ],
+    "keywords": [
+     [
+      "silent",
+      "hill"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -513,6 +797,22 @@
    "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 293,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "xex",
+     "zar"
+    ],
+    "keywords": [
+     [
+      "skate",
+      "3"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -547,6 +847,22 @@
    "description": "Unofficial Android port of Unleashed Recompiled, built with Anthropic's Fable 5 AI under human direction, device testing and debugging. Artifacts, freezes and audio issues possible. SPECIAL THANKS to everyone testing and reporting.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 263,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "xex",
+     "zar"
+    ],
+    "keywords": [
+     [
+      "sonic",
+      "unleashed"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -576,6 +892,29 @@
    "description": "SF64 Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 120,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "star",
+      "fox"
+     ],
+     [
+      "starfox"
+     ],
+     [
+      "lylat",
+      "wars"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -605,6 +944,23 @@
    "description": "Ghostship android port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 50,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "super",
+      "mario",
+      "64"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -634,6 +990,21 @@
    "description": "early version",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 55,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "sfc",
+     "smc"
+    ],
+    "keywords": [
+     [
+      "super",
+      "metroid"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": true,
    "missing": false,
    "release": {
@@ -663,6 +1034,22 @@
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 551,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "super",
+      "smash"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -697,6 +1084,13 @@
    "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 214,
+   "createdAt": null,
+   "match": {
+    "extensions": [],
+    "keywords": [],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -731,6 +1125,24 @@
    "description": "A port of Zelda3 to Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 246,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "sfc",
+     "smc"
+    ],
+    "keywords": [
+     [
+      "link",
+      "past"
+     ],
+     [
+      "zelda3"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -760,6 +1172,21 @@
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 115,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "majora"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -789,6 +1216,21 @@
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 688,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "z64",
+     "n64",
+     "v64"
+    ],
+    "keywords": [
+     [
+      "ocarina"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -818,6 +1260,19 @@
    "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 210,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "gba"
+    ],
+    "keywords": [
+     [
+      "minish"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -847,6 +1302,23 @@
    "description": "This project is a fork of the original **Dusklight** project, specifically ported to Android and featuring a second-screen mod designed for dual-screen devices (such as the AYN Thor).",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 129,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "gcm",
+     "rvz",
+     "ciso"
+    ],
+    "keywords": [
+     [
+      "twilight",
+      "princess"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
@@ -876,6 +1348,23 @@
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 6657,
+   "createdAt": null,
+   "match": {
+    "extensions": [
+     "iso",
+     "gcm",
+     "rvz",
+     "ciso"
+    ],
+    "keywords": [
+     [
+      "twilight",
+      "princess"
+     ]
+    ],
+    "files": [],
+    "sha1": []
+   },
    "archived": false,
    "missing": false,
    "release": {
