@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T10:09:20.944Z",
+ "generated": "2026-12-10T10:17:17.571Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -15,7 +15,7 @@
    "description": "Android Port of Banjo-Kazooie made using N64: Recompiled",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 119,
-   "createdAt": null,
+   "createdAt": "2026-05-26T06:59:14Z",
    "match": {
     "extensions": [
      "z64",
@@ -60,7 +60,7 @@
    "description": "Recompile Castlevania: Legacy of Darkness (N64) into a native executable using N64Recomp",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 12,
-   "createdAt": null,
+   "createdAt": "2026-08-19T19:35:48Z",
    "match": {
     "extensions": [
      "z64",
@@ -106,7 +106,7 @@
    "description": "Recompilation project for Castlevania: Symphony of the Night",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 58,
-   "createdAt": null,
+   "createdAt": "2026-08-11T20:27:50Z",
    "match": {
     "extensions": [
      "bin",
@@ -158,7 +158,7 @@
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 367,
-   "createdAt": null,
+   "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
      "bin",
@@ -206,7 +206,7 @@
    "description": "A Crash Team Racing Decompilation Project - Port on Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 64,
-   "createdAt": null,
+   "createdAt": "2026-07-10T11:08:40Z",
    "match": {
     "extensions": [
      "bin",
@@ -257,8 +257,8 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10096,
-   "createdAt": null,
+   "stars": 10097,
+   "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
     "keywords": [],
@@ -296,7 +296,7 @@
    "description": "Android port of Mystical Ninja Starring Goemon via static recompilation, with RT64 Vulkan rendering. Bring your own ROM.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 19,
-   "createdAt": null,
+   "createdAt": "2026-07-17T03:27:33Z",
    "match": {
     "extensions": [
      "z64",
@@ -344,7 +344,7 @@
    "description": "An Android/Linux fork of Goldeneye-Recomp, with very WIP Ayn Thor Dual Screen support",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 70,
-   "createdAt": null,
+   "createdAt": "2026-06-15T23:11:00Z",
    "match": {
     "extensions": [
      "iso",
@@ -388,7 +388,7 @@
    "description": "Android Port of Harvest Moon 64 made using N64: Recompiled",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 37,
-   "createdAt": null,
+   "createdAt": "2026-08-05T06:28:31Z",
    "match": {
     "extensions": [
      "z64",
@@ -433,7 +433,7 @@
    "description": "Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 127,
-   "createdAt": null,
+   "createdAt": "2025-07-20T04:22:36Z",
    "match": {
     "extensions": [
      "z64",
@@ -478,7 +478,7 @@
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 785,
-   "createdAt": null,
+   "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
      "iso",
@@ -523,7 +523,7 @@
    "description": null,
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 97,
-   "createdAt": null,
+   "createdAt": "2026-06-26T01:35:53Z",
    "match": {
     "extensions": [],
     "keywords": [],
@@ -561,7 +561,7 @@
    "description": "OpenMW for Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 363,
-   "createdAt": null,
+   "createdAt": "2018-01-14T19:36:56Z",
    "match": {
     "extensions": [],
     "keywords": [],
@@ -599,7 +599,7 @@
    "description": "Android Port!! work in progress port of n64decomp/perfect_dark to modern platforms",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 113,
-   "createdAt": null,
+   "createdAt": "2025-08-04T02:23:17Z",
    "match": {
     "extensions": [
      "z64",
@@ -644,7 +644,7 @@
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 488,
-   "createdAt": null,
+   "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
      "gb",
@@ -696,7 +696,7 @@
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 4251,
-   "createdAt": null,
+   "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
      "gb",
@@ -743,8 +743,8 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 957,
-   "createdAt": null,
+   "stars": 958,
+   "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
      "bin",
@@ -797,7 +797,7 @@
    "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 293,
-   "createdAt": null,
+   "createdAt": "2026-06-17T17:47:49Z",
    "match": {
     "extensions": [
      "iso",
@@ -847,7 +847,7 @@
    "description": "Unofficial Android port of Unleashed Recompiled, built with Anthropic's Fable 5 AI under human direction, device testing and debugging. Artifacts, freezes and audio issues possible. SPECIAL THANKS to everyone testing and reporting.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 263,
-   "createdAt": null,
+   "createdAt": "2026-07-04T06:44:05Z",
    "match": {
     "extensions": [
      "iso",
@@ -892,7 +892,7 @@
    "description": "SF64 Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 120,
-   "createdAt": null,
+   "createdAt": "2025-07-27T07:47:12Z",
    "match": {
     "extensions": [
      "z64",
@@ -944,7 +944,7 @@
    "description": "Ghostship android port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 50,
-   "createdAt": null,
+   "createdAt": "2026-01-21T13:06:35Z",
    "match": {
     "extensions": [
      "z64",
@@ -990,7 +990,7 @@
    "description": "early version",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 55,
-   "createdAt": null,
+   "createdAt": "2026-07-23T21:22:42Z",
    "match": {
     "extensions": [
      "sfc",
@@ -1034,7 +1034,7 @@
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 551,
-   "createdAt": null,
+   "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
      "z64",
@@ -1084,7 +1084,7 @@
    "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 214,
-   "createdAt": null,
+   "createdAt": "2026-05-16T11:11:33Z",
    "match": {
     "extensions": [],
     "keywords": [],
@@ -1125,7 +1125,7 @@
    "description": "A port of Zelda3 to Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 246,
-   "createdAt": null,
+   "createdAt": "2026-07-09T19:50:03Z",
    "match": {
     "extensions": [
      "sfc",
@@ -1172,7 +1172,7 @@
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 115,
-   "createdAt": null,
+   "createdAt": "2026-05-23T03:45:34Z",
    "match": {
     "extensions": [
      "z64",
@@ -1216,7 +1216,7 @@
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 688,
-   "createdAt": null,
+   "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
      "z64",
@@ -1260,7 +1260,7 @@
    "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 210,
-   "createdAt": null,
+   "createdAt": "2026-07-26T10:33:34Z",
    "match": {
     "extensions": [
      "gba"
@@ -1302,7 +1302,7 @@
    "description": "This project is a fork of the original **Dusklight** project, specifically ported to Android and featuring a second-screen mod designed for dual-screen devices (such as the AYN Thor).",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 129,
-   "createdAt": null,
+   "createdAt": "2026-07-18T14:30:30Z",
    "match": {
     "extensions": [
      "iso",
@@ -1347,8 +1347,8 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6657,
-   "createdAt": null,
+   "stars": 6656,
+   "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
      "iso",
