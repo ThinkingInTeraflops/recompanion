@@ -1,0 +1,22 @@
+# Never commit real console keys or game dumps.
+*.keys
+*.nsp
+*.xci
+*.nca
+# ...except the fake fixtures (random data, random keys) used by the unit test.
+!android/app/src/test/resources/*.keys
+!android/app/src/test/resources/*.nsp
+
+# Local state
+gui-settings.json
+*_extracted/
+node_modules/
+
+# Android build output
+android/.gradle/
+android/.idea/
+android/.kotlin/
+android/local.properties
+android/build/
+android/app/build/
+*.iml

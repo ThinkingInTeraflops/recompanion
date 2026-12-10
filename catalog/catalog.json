@@ -1,0 +1,867 @@
+{
+ "version": 1,
+ "generated": "2026-12-10T09:13:29.232Z",
+ "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
+ "entries": [
+  {
+   "id": "banjo-kazooie-recomp",
+   "name": "Banjo-Kazooie Recomp",
+   "platform": "N64",
+   "kind": "recomp",
+   "repo": "AurelioB/BanjoRecomp-Android",
+   "homepage": "https://github.com/AurelioB/BanjoRecomp-Android",
+   "packageName": "com.aure.banjorecomp",
+   "description": "Android Port of Banjo-Kazooie made using N64: Recompiled",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 119,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "android-v0.1.1",
+    "name": "BanjoRecomp Android - Dual Screen edition!",
+    "publishedAt": "2026-06-14T04:18:31Z",
+    "prerelease": false,
+    "url": "https://github.com/AurelioB/BanjoRecomp-Android/releases/tag/android-v0.1.1",
+    "assets": [
+     {
+      "name": "BanjoRecompiled-v0.1.1-Android-ARM64.apk",
+      "url": "https://github.com/AurelioB/BanjoRecomp-Android/releases/download/android-v0.1.1/BanjoRecompiled-v0.1.1-Android-ARM64.apk",
+      "size": 8718192
+     }
+    ]
+   }
+  },
+  {
+   "id": "castlevania-lod-recomp",
+   "name": "Castlevania: Legacy of Darkness Recomp",
+   "platform": "N64",
+   "kind": "recomp",
+   "repo": "sergiomanzur/cvlod_recomp",
+   "homepage": "https://github.com/sergiomanzur/cvlod_recomp",
+   "packageName": "com.sergiomanzur.cvlodrecomp",
+   "description": "Recompile Castlevania: Legacy of Darkness (N64) into a native executable using N64Recomp",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 12,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.2.31",
+    "name": "v0.2.31 - Android S24 fixes + Windows build",
+    "publishedAt": "2026-09-29T21:36:59Z",
+    "prerelease": false,
+    "url": "https://github.com/sergiomanzur/cvlod_recomp/releases/tag/v0.2.31",
+    "assets": [
+     {
+      "name": "LodRecomp-v0.2.31-android.apk",
+      "url": "https://github.com/sergiomanzur/cvlod_recomp/releases/download/v0.2.31/LodRecomp-v0.2.31-android.apk",
+      "size": 87859195
+     }
+    ]
+   }
+  },
+  {
+   "id": "castlevania-sotn-recomp",
+   "name": "Castlevania: Symphony of the Night Recomp",
+   "platform": "PlayStation",
+   "kind": "recomp",
+   "repo": "sergiomanzur/SymphonyRecomp",
+   "homepage": "https://github.com/sergiomanzur/SymphonyRecomp",
+   "packageName": "com.sergiomanzur.sotnrecomp",
+   "description": "Recompilation project for Castlevania: Symphony of the Night",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 58,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "android-v0.11.1b",
+    "name": "Android Beta 0.11.1",
+    "publishedAt": "2026-11-18T21:20:32Z",
+    "prerelease": false,
+    "url": "https://github.com/sergiomanzur/SymphonyRecomp/releases/tag/android-v0.11.1b",
+    "assets": [
+     {
+      "name": "SymphonyRecomp-Android-Beta-0.11.1.apk",
+      "url": "https://github.com/sergiomanzur/SymphonyRecomp/releases/download/android-v0.11.1b/SymphonyRecomp-Android-Beta-0.11.1.apk",
+      "size": 59718055
+     }
+    ]
+   }
+  },
+  {
+   "id": "crash-bandicoot",
+   "name": "Crash Bandicoot",
+   "platform": "PlayStation",
+   "kind": "decomp",
+   "repo": "Matteo842/CrashBandicoot-Launcher",
+   "homepage": "https://github.com/Matteo842/CrashBandicoot-Launcher",
+   "packageName": "com.matteo842.crashbandicoot",
+   "description": "CrashBandicoot native pc port",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 367,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "2.9",
+    "name": "2.9",
+    "publishedAt": "2026-11-30T23:28:52Z",
+    "prerelease": false,
+    "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/2.9",
+    "assets": [
+     {
+      "name": "CrashBandicoot-2.9.apk",
+      "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
+      "size": 118325057
+     }
+    ]
+   }
+  },
+  {
+   "id": "crash-team-racing",
+   "name": "Crash Team Racing",
+   "platform": "PlayStation",
+   "kind": "decomp",
+   "repo": "Simon358/ctr-native-android",
+   "homepage": "https://github.com/Simon358/ctr-native-android",
+   "packageName": "com.simon358.ctrnative",
+   "description": "A Crash Team Racing Decompilation Project - Port on Android",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 64,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "Android-Build4",
+    "name": "CTR-native-android (26/07/2026)",
+    "publishedAt": "2026-07-26T15:23:06Z",
+    "prerelease": false,
+    "url": "https://github.com/Simon358/ctr-native-android/releases/tag/Android-Build4",
+    "assets": [
+     {
+      "name": "CTR-native-android.26.07.2026.apk",
+      "url": "https://github.com/Simon358/ctr-native-android/releases/download/Android-Build4/CTR-native-android.26.07.2026.apk",
+      "size": 6912189
+     }
+    ]
+   }
+  },
+  {
+   "id": "devilutionx",
+   "name": "Diablo 1 (DevilutionX)",
+   "platform": "PC",
+   "kind": "port",
+   "repo": "diasurgical/DevilutionX",
+   "homepage": "https://github.com/diasurgical/DevilutionX",
+   "packageName": "org.diasurgical.devilutionx",
+   "description": null,
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": null,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "1.5.5",
+    "name": "1.5.5",
+    "publishedAt": "2025-10-30T17:00:17Z",
+    "prerelease": false,
+    "url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
+    "assets": [
+     {
+      "name": "devilutionx-android.apk",
+      "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
+      "size": 18840504
+     }
+    ]
+   }
+  },
+  {
+   "id": "goemon64-recomp",
+   "name": "Goemon 64 Recomp",
+   "platform": "N64",
+   "kind": "recomp",
+   "repo": "ogdanimal/Goemon64Recomp-Android",
+   "homepage": "https://github.com/ogdanimal/Goemon64Recomp-Android",
+   "packageName": "com.ogdanimal.goemon64",
+   "description": "Android port of Mystical Ninja Starring Goemon via static recompilation, with RT64 Vulkan rendering. Bring your own ROM.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 19,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v1.0.8",
+    "name": "Goemon64Recomp Android v1.0.8",
+    "publishedAt": "2026-10-04T17:34:50Z",
+    "prerelease": false,
+    "url": "https://github.com/ogdanimal/Goemon64Recomp-Android/releases/tag/v1.0.8",
+    "assets": [
+     {
+      "name": "Goemon64Recomp-1.0.8-arm64-v8a.apk",
+      "url": "https://github.com/ogdanimal/Goemon64Recomp-Android/releases/download/v1.0.8/Goemon64Recomp-1.0.8-arm64-v8a.apk",
+      "size": 25477319
+     }
+    ]
+   }
+  },
+  {
+   "id": "goldeneye-xbla-recomp",
+   "name": "GoldenEye 007 (XBLA) Recomp",
+   "platform": "Xbox 360",
+   "kind": "recomp",
+   "repo": "jeffory/GoldenEye-Recomp",
+   "homepage": "https://github.com/jeffory/GoldenEye-Recomp",
+   "packageName": "com.jeffory.goldeneyerecomp",
+   "description": "An Android/Linux fork of Goldeneye-Recomp, with very WIP Ayn Thor Dual Screen support",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 70,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v1.7.1",
+    "name": "GoldenEye Recomp v1.7.1",
+    "publishedAt": "2026-08-28T09:01:17Z",
+    "prerelease": false,
+    "url": "https://github.com/jeffory/GoldenEye-Recomp/releases/tag/v1.7.1",
+    "assets": [
+     {
+      "name": "GoldenEye-Recomp-v1.7.1-android-arm64.apk",
+      "url": "https://github.com/jeffory/GoldenEye-Recomp/releases/download/v1.7.1/GoldenEye-Recomp-v1.7.1-android-arm64.apk",
+      "size": 34422630
+     }
+    ]
+   }
+  },
+  {
+   "id": "harvest-moon-64-recomp",
+   "name": "Harvest Moon 64 Recomp",
+   "platform": "N64",
+   "kind": "recomp",
+   "repo": "igawa6/HarvestMoon64Recomp",
+   "homepage": "https://github.com/igawa6/HarvestMoon64Recomp",
+   "packageName": "com.igawa6.harvestmoon64",
+   "description": "Android Port of Harvest Moon 64 made using N64: Recompiled",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 37,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.2.0",
+    "name": "HM64 Android 0.2.0",
+    "publishedAt": "2026-08-07T15:54:22Z",
+    "prerelease": false,
+    "url": "https://github.com/igawa6/HarvestMoon64Recomp/releases/tag/v0.2.0",
+    "assets": [
+     {
+      "name": "hm64recomp-android-0.2.0.apk",
+      "url": "https://github.com/igawa6/HarvestMoon64Recomp/releases/download/v0.2.0/hm64recomp-android-0.2.0.apk",
+      "size": 7115716
+     }
+    ]
+   }
+  },
+  {
+   "id": "spaghettikart",
+   "name": "Mario Kart 64 (SpaghettiKart)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "izzy2lost/SpaghettiKart",
+   "homepage": "https://github.com/izzy2lost/SpaghettiKart",
+   "packageName": "com.izzy2lost.spaghettikart",
+   "description": "Android",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 127,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "2.0.0",
+    "name": "Spaghetti Kart 2.0.0 ",
+    "publishedAt": "2026-08-03T01:56:41Z",
+    "prerelease": false,
+    "url": "https://github.com/izzy2lost/SpaghettiKart/releases/tag/2.0.0",
+    "assets": [
+     {
+      "name": "app-release.apk",
+      "url": "https://github.com/izzy2lost/SpaghettiKart/releases/download/2.0.0/app-release.apk",
+      "size": 34135999
+     }
+    ]
+   }
+  },
+  {
+   "id": "kartpad",
+   "name": "Mario Kart Wii (kartpad)",
+   "platform": "Wii",
+   "kind": "decomp",
+   "repo": "chrissotraidis/kartpad",
+   "homepage": "https://github.com/chrissotraidis/kartpad",
+   "packageName": null,
+   "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 785,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.8.13",
+    "name": "KartPad 0.8.13: Retro Rewind Language Crash Fix, One Speed Choice, Faster Menu Movies",
+    "publishedAt": "2026-11-28T10:54:57Z",
+    "prerelease": false,
+    "url": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.13",
+    "assets": [
+     {
+      "name": "KartPad-v0.8.13-android.apk",
+      "url": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-android.apk",
+      "size": 70650596
+     }
+    ]
+   }
+  },
+  {
+   "id": "openmw-ds",
+   "name": "Morrowind (OpenMW-DS)",
+   "platform": "PC",
+   "kind": "port",
+   "repo": "Josh-Daniels/OpenMW-DS",
+   "homepage": "https://github.com/Josh-Daniels/OpenMW-DS",
+   "packageName": "com.joshdaniels.openmwds",
+   "description": null,
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": null,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v1.5.0",
+    "name": "OpenMW-DS v1.5.0",
+    "publishedAt": "2026-12-10T02:24:38Z",
+    "prerelease": false,
+    "url": "https://github.com/Josh-Daniels/OpenMW-DS/releases/tag/v1.5.0",
+    "assets": [
+     {
+      "name": "OpenMW-DSv1.5.0.apk",
+      "url": "https://github.com/Josh-Daniels/OpenMW-DS/releases/download/v1.5.0/OpenMW-DSv1.5.0.apk",
+      "size": 71544145
+     }
+    ]
+   }
+  },
+  {
+   "id": "openmw",
+   "name": "Morrowind (OpenMW)",
+   "platform": "PC",
+   "kind": "port",
+   "repo": "xyzz/openmw-android",
+   "homepage": "https://github.com/xyzz/openmw-android",
+   "packageName": "com.xyzz.openmw",
+   "description": null,
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": null,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "0.46.0-40",
+    "name": "0.46.0-40",
+    "publishedAt": "2021-05-09T21:22:01Z",
+    "prerelease": false,
+    "url": "https://github.com/xyzz/openmw-android/releases/tag/0.46.0-40",
+    "assets": [
+     {
+      "name": "omw_release_0.46.0-40.apk",
+      "url": "https://github.com/xyzz/openmw-android/releases/download/0.46.0-40/omw_release_0.46.0-40.apk",
+      "size": 49085613
+     }
+    ]
+   }
+  },
+  {
+   "id": "perfect-dark",
+   "name": "Perfect Dark",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "izzy2lost/perfect_dark",
+   "homepage": "https://github.com/izzy2lost/perfect_dark",
+   "packageName": "com.izzy2lost.perfectdark",
+   "description": "Android Port!! work in progress port of n64decomp/perfect_dark to modern platforms",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 113,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "2.0.0",
+    "name": "Perfect Dark Android Port 2.0.0",
+    "publishedAt": "2026-08-27T17:15:19Z",
+    "prerelease": false,
+    "url": "https://github.com/izzy2lost/perfect_dark/releases/tag/2.0.0",
+    "assets": [
+     {
+      "name": "app-release.apk",
+      "url": "https://github.com/izzy2lost/perfect_dark/releases/download/2.0.0/app-release.apk",
+      "size": 15177462
+     }
+    ]
+   }
+  },
+  {
+   "id": "pokemon-gen2-recomp",
+   "name": "Pokemon Gen 2 Recomped",
+   "platform": "Game Boy",
+   "kind": "recomp",
+   "repo": "UNDERdecoded/Gen2Recomped",
+   "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
+   "packageName": "com.underdecoded.gen2recomped",
+   "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 488,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.8.66",
+    "name": "0.8.66",
+    "publishedAt": "2026-12-10T03:23:17Z",
+    "prerelease": false,
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.66",
+    "assets": [
+     {
+      "name": "Gen2Recomped-0.8.66-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.66/Gen2Recomped-0.8.66-android.apk",
+      "size": 137186447
+     }
+    ]
+   }
+  },
+  {
+   "id": "pokemon-gen1-recomp",
+   "name": "Pokemon Red/Blue Recomp",
+   "platform": "Game Boy",
+   "kind": "recomp",
+   "repo": "bryanthaboi/gen1recomp",
+   "homepage": "https://github.com/bryanthaboi/gen1recomp",
+   "packageName": "com.bryanthaboi.pokemonredblue",
+   "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 4251,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.4.10",
+    "name": "0.4.10",
+    "publishedAt": "2026-12-07T18:09:14Z",
+    "prerelease": false,
+    "url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.10",
+    "assets": [
+     {
+      "name": "gen1recomp-0.4.10-android.apk",
+      "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-android.apk",
+      "size": 46590211
+     }
+    ]
+   }
+  },
+  {
+   "id": "silent-hill-decomp",
+   "name": "Silent Hill Decomp",
+   "platform": "PlayStation",
+   "kind": "decomp",
+   "repo": "SlickAmogus/silent-hill-decomp",
+   "homepage": "https://github.com/SlickAmogus/silent-hill-decomp",
+   "packageName": "com.slickamogus.silenthill",
+   "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 957,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "crossplatform-beta",
+    "name": "Cross-platform Beta Release (PC/Mac/Linux/Android/iOS/Xbox)",
+    "publishedAt": "2026-09-04T08:39:34Z",
+    "prerelease": false,
+    "url": "https://github.com/SlickAmogus/sh1pc/releases/tag/crossplatform-beta",
+    "assets": [
+     {
+      "name": "SHAndroid_100926_OLD.apk",
+      "url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
+      "size": 13884195
+     },
+     {
+      "name": "SHAndroid_101226b.apk",
+      "url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_101226b.apk",
+      "size": 10788315
+     }
+    ]
+   }
+  },
+  {
+   "id": "skate3-mobile",
+   "name": "Skate 3 Mobile",
+   "platform": "Xbox 360",
+   "kind": "recomp",
+   "repo": "Buku313/Skate3-Mobile",
+   "homepage": "https://github.com/Buku313/Skate3-Mobile",
+   "packageName": "com.buku313.skate3mobile",
+   "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 293,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v2.1.0",
+    "name": "Skate 3 Mobile v2.1.0 DEV",
+    "publishedAt": "2026-09-15T04:05:29Z",
+    "prerelease": false,
+    "url": "https://github.com/Buku313/Skate3-Mobile/releases/tag/v2.1.0",
+    "assets": [
+     {
+      "name": "Skate3-Mobile-Android-debug.apk",
+      "url": "https://github.com/Buku313/Skate3-Mobile/releases/download/v2.1.0/Skate3-Mobile-Android-debug.apk",
+      "size": 42057478
+     },
+     {
+      "name": "Skate3-Mobile-Android.apk",
+      "url": "https://github.com/Buku313/Skate3-Mobile/releases/download/v2.1.0/Skate3-Mobile-Android.apk",
+      "size": 37946789
+     }
+    ]
+   }
+  },
+  {
+   "id": "sonic-unleashed-recomp",
+   "name": "Sonic Unleashed Recomp",
+   "platform": "Xbox 360",
+   "kind": "recomp",
+   "repo": "SansNope/UnleashedRecomp-Android",
+   "homepage": "https://github.com/SansNope/UnleashedRecomp-Android",
+   "packageName": "com.sansnope.unleashedrecomp",
+   "description": "Unofficial Android port of Unleashed Recompiled, built with Anthropic's Fable 5 AI under human direction, device testing and debugging. Artifacts, freezes and audio issues possible. SPECIAL THANKS to everyone testing and reporting.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 263,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.6.1",
+    "name": "Unleashed Recomp Android 0.6.1",
+    "publishedAt": "2026-10-10T02:06:44Z",
+    "prerelease": false,
+    "url": "https://github.com/SansNope/UnleashedRecomp-Android/releases/tag/v0.6.1",
+    "assets": [
+     {
+      "name": "UnleashedRecomp_0.6.1.apk",
+      "url": "https://github.com/SansNope/UnleashedRecomp-Android/releases/download/v0.6.1/UnleashedRecomp_0.6.1.apk",
+      "size": 70169911
+     }
+    ]
+   }
+  },
+  {
+   "id": "starship",
+   "name": "Star Fox 64 (Starship)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "izzy2lost/Starship",
+   "homepage": "https://github.com/izzy2lost/Starship",
+   "packageName": "com.izzy2lost.starship",
+   "description": "SF64 Android Port",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 120,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v2.0.0",
+    "name": "Starship v2.0.0",
+    "publishedAt": "2026-08-04T03:48:32Z",
+    "prerelease": false,
+    "url": "https://github.com/izzy2lost/Starship/releases/tag/v2.0.0",
+    "assets": [
+     {
+      "name": "starship-v2.0.0.apk",
+      "url": "https://github.com/izzy2lost/Starship/releases/download/v2.0.0/starship-v2.0.0.apk",
+      "size": 24221247
+     }
+    ]
+   }
+  },
+  {
+   "id": "ghostship",
+   "name": "Super Mario 64 (Ghostship)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "izzy2lost/Ghostship",
+   "homepage": "https://github.com/izzy2lost/Ghostship",
+   "packageName": "com.izzy2lost.ghostship",
+   "description": "Ghostship android port",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 50,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "1.0.1",
+    "name": "Ghostship Android port",
+    "publishedAt": "2026-01-29T13:32:57Z",
+    "prerelease": false,
+    "url": "https://github.com/izzy2lost/Ghostship/releases/tag/1.0.1",
+    "assets": [
+     {
+      "name": "app-release.apk",
+      "url": "https://github.com/izzy2lost/Ghostship/releases/download/1.0.1/app-release.apk",
+      "size": 23435683
+     }
+    ]
+   }
+  },
+  {
+   "id": "super-metroid",
+   "name": "Super Metroid",
+   "platform": "SNES",
+   "kind": "decomp",
+   "repo": "Raekwon1603/super_metroid-android",
+   "homepage": "https://github.com/Raekwon1603/super_metroid-android",
+   "packageName": "com.raekwon1603.supermetroid",
+   "description": "early version",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 55,
+   "archived": true,
+   "missing": false,
+   "release": {
+    "tag": "v1.2",
+    "name": "v1.2 — Project moved",
+    "publishedAt": "2026-09-08T11:42:20Z",
+    "prerelease": false,
+    "url": "https://github.com/Raekwon1603/super_metroid-android/releases/tag/v1.2",
+    "assets": [
+     {
+      "name": "app-debug.apk",
+      "url": "https://github.com/Raekwon1603/super_metroid-android/releases/download/v1.2/app-debug.apk",
+      "size": 1643579
+     }
+    ]
+   }
+  },
+  {
+   "id": "battleship",
+   "name": "Super Smash Bros. (BattleShip)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "JRickey/BattleShip",
+   "homepage": "https://github.com/JRickey/BattleShip",
+   "packageName": "com.jrickey.battleship",
+   "description": "A smashin' port for PC, Mac, and Linux!",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 551,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v1.6",
+    "name": "v1.6",
+    "publishedAt": "2026-08-12T03:19:33Z",
+    "prerelease": false,
+    "url": "https://github.com/JRickey/BattleShip/releases/tag/v1.6",
+    "assets": [
+     {
+      "name": "BattleShip-android-armeabi-v7a.apk",
+      "url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
+      "size": 112302311
+     },
+     {
+      "name": "BattleShip-android.apk",
+      "url": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android.apk",
+      "size": 129968791
+     }
+    ]
+   }
+  },
+  {
+   "id": "simpsons-hit-and-run",
+   "name": "The Simpsons: Hit & Run",
+   "platform": "PC",
+   "kind": "port",
+   "repo": "Carlox33/The-Simpsons-Hit-and-Run-Android",
+   "homepage": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android",
+   "packageName": "com.carlox33.hitandrun",
+   "description": null,
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": null,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v0.94",
+    "name": "Version 0.94 - Install outside Android/data and vehicle turn animation fix",
+    "publishedAt": "2026-11-28T00:10:29Z",
+    "prerelease": false,
+    "url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/tag/v0.94",
+    "assets": [
+     {
+      "name": "SimpsonsNTSC.apk",
+      "url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/download/v0.94/SimpsonsNTSC.apk",
+      "size": 79881270
+     },
+     {
+      "name": "SimpsonsPAL.apk",
+      "url": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/download/v0.94/SimpsonsPAL.apk",
+      "size": 80929846
+     }
+    ]
+   }
+  },
+  {
+   "id": "zelda3",
+   "name": "Zelda: A Link to the Past",
+   "platform": "SNES",
+   "kind": "decomp",
+   "repo": "samyost1/zelda3-android",
+   "homepage": "https://github.com/samyost1/zelda3-android",
+   "packageName": "com.samyost1.zelda3android",
+   "description": "A port of Zelda3 to Android",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 246,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v2.0",
+    "name": "v2.0",
+    "publishedAt": "2026-07-24T15:25:37Z",
+    "prerelease": false,
+    "url": "https://github.com/samyost1/zelda3-android/releases/tag/v2.0",
+    "assets": [
+     {
+      "name": "zelda3-dualscreen.apk",
+      "url": "https://github.com/samyost1/zelda3-android/releases/download/v2.0/zelda3-dualscreen.apk",
+      "size": 9999668
+     }
+    ]
+   }
+  },
+  {
+   "id": "2ship2harkinian",
+   "name": "Zelda: Majora's Mask (2 Ship)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "linkzenic/2ship2harkinian-Android",
+   "homepage": "https://github.com/linkzenic/2ship2harkinian-Android",
+   "packageName": "org.linkzenic.twoship",
+   "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 115,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v5.0.1.ports.5",
+    "name": "2 Ship 2 Harkinian v5.0.1.ports.5 — Unified Release",
+    "publishedAt": "2026-11-26T20:40:17Z",
+    "prerelease": false,
+    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.5",
+    "assets": [
+     {
+      "name": "2Ship-Android-v5.0.1.ports.5.apk",
+      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.5/2Ship-Android-v5.0.1.ports.5.apk",
+      "size": 38656897
+     }
+    ]
+   }
+  },
+  {
+   "id": "shipwright",
+   "name": "Zelda: Ocarina of Time (Shipwright)",
+   "platform": "N64",
+   "kind": "decomp",
+   "repo": "Waterdish/Shipwright-Android",
+   "homepage": "https://github.com/Waterdish/Shipwright-Android",
+   "packageName": "com.waterdish.shipwright",
+   "description": "Ship of Harkinian Android Port",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 688,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v9.0.2P2",
+    "name": "9.0.2 Patch 2",
+    "publishedAt": "2025-07-11T06:03:00Z",
+    "prerelease": false,
+    "url": "https://github.com/Waterdish/Shipwright-Android/releases/tag/v9.0.2P2",
+    "assets": [
+     {
+      "name": "soh.apk",
+      "url": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
+      "size": 40283660
+     }
+    ]
+   }
+  },
+  {
+   "id": "minish-cap",
+   "name": "Zelda: The Minish Cap",
+   "platform": "GBA",
+   "kind": "decomp",
+   "repo": "samyost1/tmc-android",
+   "homepage": "https://github.com/samyost1/tmc-android",
+   "packageName": "com.samyost1.tmcandroid",
+   "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 210,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v1.2",
+    "name": "Dual Screen v1.2",
+    "publishedAt": "2026-08-19T15:06:11Z",
+    "prerelease": false,
+    "url": "https://github.com/samyost1/tmc-android/releases/tag/v1.2",
+    "assets": [
+     {
+      "name": "tmc-dual-screen-v1.2.apk",
+      "url": "https://github.com/samyost1/tmc-android/releases/download/v1.2/tmc-dual-screen-v1.2.apk",
+      "size": 28531109
+     }
+    ]
+   }
+  },
+  {
+   "id": "dusklight-ds",
+   "name": "Zelda: Twilight Princess (Dusklight DS)",
+   "platform": "GameCube",
+   "kind": "decomp",
+   "repo": "igawa6/dusklight",
+   "homepage": "https://github.com/igawa6/dusklight",
+   "packageName": "com.igawa6.dusklight",
+   "description": "This project is a fork of the original **Dusklight** project, specifically ported to Android and featuring a second-screen mod designed for dual-screen devices (such as the AYN Thor).",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 129,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v2.0.3-ds-3.0.3",
+    "name": "Dual-Screen 3.0.3 (based on Dusklight v2.0.3)",
+    "publishedAt": "2026-10-06T02:43:30Z",
+    "prerelease": false,
+    "url": "https://github.com/igawa6/dusklight/releases/tag/v2.0.3-ds-3.0.3",
+    "assets": [
+     {
+      "name": "dusklight-v2.0.3-ds-3.0.3.apk",
+      "url": "https://github.com/igawa6/dusklight/releases/download/v2.0.3-ds-3.0.3/dusklight-v2.0.3-ds-3.0.3.apk",
+      "size": 64512918
+     }
+    ]
+   }
+  },
+  {
+   "id": "dusklight",
+   "name": "Zelda: Twilight Princess (Dusklight)",
+   "platform": "GameCube",
+   "kind": "decomp",
+   "repo": "TwilitRealm/dusklight",
+   "homepage": "https://github.com/TwilitRealm/dusklight",
+   "packageName": "com.twilitrealm.dusklight",
+   "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
+   "requires": "Your own copy of the original game. The project page explains which files it needs.",
+   "stars": 6657,
+   "archived": false,
+   "missing": false,
+   "release": {
+    "tag": "v2.0.3",
+    "name": "v2.0.3",
+    "publishedAt": "2026-09-30T07:06:44Z",
+    "prerelease": false,
+    "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.3",
+    "assets": [
+     {
+      "name": "Dusklight-v2.0.3-android-arm64.apk",
+      "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
+      "size": 58700704
+     }
+    ]
+   }
+  }
+ ]
+}
