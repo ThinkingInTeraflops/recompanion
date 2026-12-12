@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-11T23:24:05.798Z",
+ "generated": "2026-12-12T14:45:08.204Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -157,7 +157,7 @@
    "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 369,
+   "stars": 371,
    "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10098,
+   "stars": 10104,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 784,
+   "stars": 785,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -643,7 +643,7 @@
    "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 489,
+   "stars": 490,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4257,
+   "stars": 4259,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -1083,7 +1083,7 @@
    "packageSource": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/download/v0.94/SimpsonsNTSC.apk",
    "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 216,
+   "stars": 217,
    "createdAt": "2026-05-16T11:11:33Z",
    "match": {
     "extensions": [],
@@ -1347,7 +1347,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6659,
+   "stars": 6663,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
