@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-16T02:17:04.828Z",
+ "generated": "2026-12-16T17:10:42.703Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -105,7 +105,7 @@
    "packageSource": "https://github.com/sergiomanzur/SymphonyRecomp/releases/download/android-v0.11.1b/SymphonyRecomp-Android-Beta-0.11.1.apk",
    "description": "Recompilation project for Castlevania: Symphony of the Night",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 58,
+   "stars": 59,
    "createdAt": "2026-08-11T20:27:50Z",
    "match": {
     "extensions": [
@@ -157,7 +157,7 @@
    "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 373,
+   "stars": 374,
    "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
@@ -522,7 +522,7 @@
    "packageSource": "https://github.com/Josh-Daniels/OpenMW-DS/releases/download/v1.5.0/OpenMW-DSv1.5.0.apk",
    "description": null,
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 98,
+   "stars": 97,
    "createdAt": "2026-06-26T01:35:53Z",
    "match": {
     "extensions": [],
@@ -640,7 +640,7 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 493,
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.68",
-    "name": "0.8.68",
-    "publishedAt": "2026-12-11T02:54:49Z",
+    "tag": "v0.8.69",
+    "name": "0.8.69",
+    "publishedAt": "2026-12-16T06:19:44Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.68",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.69",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.68-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.68/Gen2Recomped-0.8.68-android.apk",
-      "size": 137195561
+      "name": "Gen2Recomped-0.8.69-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-android.apk",
+      "size": 137195571
      }
     ]
    }
@@ -692,10 +692,10 @@
    "repo": "bryanthaboi/gen1recomp",
    "homepage": "https://github.com/bryanthaboi/gen1recomp",
    "packageName": "com.theboisclub.pokemonred",
-   "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-android.apk",
+   "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.14/gen1recomp-0.4.14-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4281,
+   "stars": 4286,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -718,16 +718,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.4.13",
-    "name": "0.4.13",
-    "publishedAt": "2026-12-14T22:14:32Z",
+    "tag": "v0.4.14",
+    "name": "0.4.14",
+    "publishedAt": "2026-12-16T16:50:26Z",
     "prerelease": false,
-    "url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.13",
+    "url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.14",
     "assets": [
      {
-      "name": "gen1recomp-0.4.13-android.apk",
-      "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-android.apk",
-      "size": 46593162
+      "name": "gen1recomp-0.4.14-android.apk",
+      "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.14/gen1recomp-0.4.14-android.apk",
+      "size": 46596140
      }
     ]
    }
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 972,
+   "stars": 975,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1033,7 +1033,7 @@
    "packageSource": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 553,
+   "stars": 554,
    "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
@@ -1168,7 +1168,7 @@
    "repo": "linkzenic/2ship2harkinian-Android",
    "homepage": "https://github.com/linkzenic/2ship2harkinian-Android",
    "packageName": "com.twoshipfork.mm",
-   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.6.1/2Ship-Android-v5.0.1.ports.6.1.apk",
+   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.7/2Ship-Android-v5.0.1.ports.7.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 118,
@@ -1190,16 +1190,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v5.0.1.ports.6.1",
-    "name": "2 Ship 2 Harkinian v5.0.1.ports.6.1 — Gyro and Startup Fixes",
-    "publishedAt": "2026-12-14T19:43:20Z",
+    "tag": "v5.0.1.ports.7",
+    "name": "2 Ship 2 Harkinian v5.0.1.ports.7 — Randomizer Saves, Rumble, and HUD Update",
+    "publishedAt": "2026-12-16T15:28:11Z",
     "prerelease": false,
-    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.6.1",
+    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.7",
     "assets": [
      {
-      "name": "2Ship-Android-v5.0.1.ports.6.1.apk",
-      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.6.1/2Ship-Android-v5.0.1.ports.6.1.apk",
-      "size": 38688417
+      "name": "2Ship-Android-v5.0.1.ports.7.apk",
+      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.7/2Ship-Android-v5.0.1.ports.7.apk",
+      "size": 38722425
      }
     ]
    }
@@ -1215,7 +1215,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 687,
+   "stars": 686,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
@@ -1347,7 +1347,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6687,
+   "stars": 6690,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
