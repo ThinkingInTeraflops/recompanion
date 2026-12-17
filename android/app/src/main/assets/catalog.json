@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-17T05:47:14.422Z",
+ "generated": "2026-12-17T12:57:46.863Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10116,
+   "stars": 10115,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -640,7 +640,7 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 493,
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.69",
-    "name": "0.8.69",
-    "publishedAt": "2026-12-16T06:19:44Z",
+    "tag": "v0.8.72",
+    "name": "0.8.72",
+    "publishedAt": "2026-12-17T09:29:04Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.69",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.72",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.69-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-android.apk",
-      "size": 137195571
+      "name": "Gen2Recomped-0.8.72-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-android.apk",
+      "size": 142714030
      }
     ]
    }
@@ -1033,7 +1033,7 @@
    "packageSource": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 554,
+   "stars": 555,
    "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
@@ -1215,7 +1215,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 686,
+   "stars": 687,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
@@ -1259,7 +1259,7 @@
    "packageSource": "https://github.com/samyost1/tmc-android/releases/download/v1.2/tmc-dual-screen-v1.2.apk",
    "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 210,
+   "stars": 211,
    "createdAt": "2026-07-26T10:33:34Z",
    "match": {
     "extensions": [
@@ -1347,7 +1347,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6693,
+   "stars": 6694,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
