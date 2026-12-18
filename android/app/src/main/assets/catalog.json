@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-17T22:01:03.962Z",
+ "generated": "2026-12-18T05:15:47.144Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4288,
+   "stars": 4289,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 975,
+   "stars": 977,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -846,7 +846,7 @@
    "packageSource": "https://github.com/SansNope/UnleashedRecomp-Android/releases/download/v0.6.1/UnleashedRecomp_0.6.1.apk",
    "description": "Unofficial Android port of Unleashed Recompiled, built with Anthropic's Fable 5 AI under human direction, device testing and debugging. Artifacts, freezes and audio issues possible. SPECIAL THANKS to everyone testing and reporting.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 262,
+   "stars": 263,
    "createdAt": "2026-07-04T06:44:05Z",
    "match": {
     "extensions": [
@@ -1033,7 +1033,7 @@
    "packageSource": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 555,
+   "stars": 556,
    "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
@@ -1215,7 +1215,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 687,
+   "stars": 688,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
@@ -1344,10 +1344,10 @@
    "repo": "TwilitRealm/dusklight",
    "homepage": "https://github.com/TwilitRealm/dusklight",
    "packageName": "dev.twilitrealm.dusk",
-   "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
+   "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6697,
+   "stars": 6698,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
@@ -1368,16 +1368,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v2.0.3",
-    "name": "v2.0.3",
-    "publishedAt": "2026-09-30T07:06:44Z",
+    "tag": "v2.0.4",
+    "name": "v2.0.4",
+    "publishedAt": "2026-12-18T00:11:13Z",
     "prerelease": false,
-    "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.3",
+    "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4",
     "assets": [
      {
-      "name": "Dusklight-v2.0.3-android-arm64.apk",
-      "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
-      "size": 58700704
+      "name": "Dusklight-v2.0.4-android-arm64.apk",
+      "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
+      "size": 58704800
      }
     ]
    }
