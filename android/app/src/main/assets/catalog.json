@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T11:58:31.501Z",
+ "generated": "2026-12-19T16:59:49.406Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -643,7 +643,7 @@
    "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.73/Gen2Recomped-0.8.73-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 496,
+   "stars": 497,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4296,
+   "stars": 4297,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -740,7 +740,7 @@
    "repo": "SlickAmogus/silent-hill-decomp",
    "homepage": "https://github.com/SlickAmogus/silent-hill-decomp",
    "packageName": "com.silenthill.port",
-   "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
+   "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 979,
@@ -766,21 +766,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "crossplatform-beta",
-    "name": "Cross-platform Beta Release (PC/Mac/Linux/Android/iOS/Xbox)",
-    "publishedAt": "2026-09-04T08:39:34Z",
+    "tag": "final-beta",
+    "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
+    "publishedAt": "2026-12-19T14:04:54Z",
     "prerelease": false,
-    "url": "https://github.com/SlickAmogus/sh1pc/releases/tag/crossplatform-beta",
+    "url": "https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta",
     "assets": [
      {
-      "name": "SHAndroid_100926_OLD.apk",
-      "url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
-      "size": 13884195
-     },
-     {
-      "name": "SHAndroid_101226b.apk",
-      "url": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_101226b.apk",
-      "size": 10788315
+      "name": "SilentHill-android.apk",
+      "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
+      "size": 16027811
      }
     ]
    }
@@ -796,7 +791,7 @@
    "packageSource": "https://github.com/Buku313/Skate3-Mobile/releases/download/v2.1.0/Skate3-Mobile-Android-debug.apk",
    "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 292,
+   "stars": 293,
    "createdAt": "2026-06-17T17:47:49Z",
    "match": {
     "extensions": [
@@ -1171,7 +1166,7 @@
    "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-Android-v5.0.1.ports.8.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 118,
+   "stars": 119,
    "createdAt": "2026-05-23T03:45:34Z",
    "match": {
     "extensions": [
