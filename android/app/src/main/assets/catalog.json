@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T05:05:24.505Z",
+ "generated": "2026-12-19T11:58:31.501Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10121,
+   "stars": 10120,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 791,
+   "stars": 792,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -643,7 +643,7 @@
    "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.73/Gen2Recomped-0.8.73-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 495,
+   "stars": 496,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4295,
+   "stars": 4296,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/crossplatform-beta/SHAndroid_100926_OLD.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 978,
+   "stars": 979,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1259,7 +1259,7 @@
    "packageSource": "https://github.com/samyost1/tmc-android/releases/download/v1.2/tmc-dual-screen-v1.2.apk",
    "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 212,
+   "stars": 213,
    "createdAt": "2026-07-26T10:33:34Z",
    "match": {
     "extensions": [
@@ -1347,7 +1347,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6699,
+   "stars": 6700,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
