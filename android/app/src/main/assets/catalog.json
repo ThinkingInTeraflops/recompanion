@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-20T04:55:01.855Z",
+ "generated": "2026-12-20T12:07:50.402Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 792,
+   "stars": 793,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -791,7 +791,7 @@
    "packageSource": "https://github.com/Buku313/Skate3-Mobile/releases/download/v2.1.0/Skate3-Mobile-Android-debug.apk",
    "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 293,
+   "stars": 294,
    "createdAt": "2026-06-17T17:47:49Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6704,
+   "stars": 6706,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
