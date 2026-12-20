@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-19T21:14:24.341Z",
+ "generated": "2026-12-20T04:55:01.855Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -522,7 +522,7 @@
    "packageSource": "https://github.com/Josh-Daniels/OpenMW-DS/releases/download/v1.5.0/OpenMW-DSv1.5.0.apk",
    "description": null,
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 97,
+   "stars": 98,
    "createdAt": "2026-06-26T01:35:53Z",
    "match": {
     "extensions": [],
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4295,
+   "stars": 4298,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 979,
+   "stars": 980,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1119,7 +1119,7 @@
    "packageSource": "https://github.com/samyost1/zelda3-android/releases/download/v2.0/zelda3-dualscreen.apk",
    "description": "A port of Zelda3 to Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 249,
+   "stars": 250,
    "createdAt": "2026-07-09T19:50:03Z",
    "match": {
     "extensions": [
@@ -1166,7 +1166,7 @@
    "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-Android-v5.0.1.ports.8.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 119,
+   "stars": 121,
    "createdAt": "2026-05-23T03:45:34Z",
    "match": {
     "extensions": [
@@ -1296,7 +1296,7 @@
    "packageSource": "https://github.com/igawa6/dusklight/releases/download/v2.0.3-ds-3.0.3/dusklight-v2.0.3-ds-3.0.3.apk",
    "description": "This project is a fork of the original **Dusklight** project, specifically ported to Android and featuring a second-screen mod designed for dual-screen devices (such as the AYN Thor).",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 133,
+   "stars": 134,
    "createdAt": "2026-07-18T14:30:30Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6700,
+   "stars": 6704,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
