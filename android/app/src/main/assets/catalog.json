@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-20T12:07:50.402Z",
+ "generated": "2026-12-20T17:18:01.156Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -105,7 +105,7 @@
    "packageSource": "https://github.com/sergiomanzur/SymphonyRecomp/releases/download/android-v0.11.1b/SymphonyRecomp-Android-Beta-0.11.1.apk",
    "description": "Recompilation project for Castlevania: Symphony of the Night",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 59,
+   "stars": 60,
    "createdAt": "2026-08-11T20:27:50Z",
    "match": {
     "extensions": [
@@ -157,7 +157,7 @@
    "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 375,
+   "stars": 376,
    "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 793,
+   "stars": 794,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -598,7 +598,7 @@
    "packageSource": "https://github.com/izzy2lost/perfect_dark/releases/download/2.0.0/app-release.apk",
    "description": "Android Port!! work in progress port of n64decomp/perfect_dark to modern platforms",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 113,
+   "stars": 114,
    "createdAt": "2025-08-04T02:23:17Z",
    "match": {
     "extensions": [
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4298,
+   "stars": 4297,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -1028,7 +1028,7 @@
    "packageSource": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 555,
+   "stars": 556,
    "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
@@ -1119,7 +1119,7 @@
    "packageSource": "https://github.com/samyost1/zelda3-android/releases/download/v2.0/zelda3-dualscreen.apk",
    "description": "A port of Zelda3 to Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 250,
+   "stars": 251,
    "createdAt": "2026-07-09T19:50:03Z",
    "match": {
     "extensions": [
@@ -1296,7 +1296,7 @@
    "packageSource": "https://github.com/igawa6/dusklight/releases/download/v2.0.3-ds-3.0.3/dusklight-v2.0.3-ds-3.0.3.apk",
    "description": "This project is a fork of the original **Dusklight** project, specifically ported to Android and featuring a second-screen mod designed for dual-screen devices (such as the AYN Thor).",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 134,
+   "stars": 135,
    "createdAt": "2026-07-18T14:30:30Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6706,
+   "stars": 6705,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
