@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-22T13:56:38.047Z",
+ "generated": "2026-12-22T23:01:49.535Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -157,7 +157,7 @@
    "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/2.9/CrashBandicoot-2.9.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 377,
+   "stars": 378,
    "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 793,
+   "stars": 794,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6717,
+   "stars": 6720,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
