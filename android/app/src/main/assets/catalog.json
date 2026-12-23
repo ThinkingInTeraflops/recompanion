@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-23T05:56:26.380Z",
+ "generated": "2026-12-23T13:42:39.192Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -640,10 +640,10 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.79/Gen2Recomped-0.8.79-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.80/Gen2Recomped-0.8.80-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 497,
+   "stars": 495,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.79",
-    "name": "0.8.79",
-    "publishedAt": "2026-12-23T05:30:56Z",
+    "tag": "v0.8.80",
+    "name": "0.8.80",
+    "publishedAt": "2026-12-23T06:36:08Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.79",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.80",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.79-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.79/Gen2Recomped-0.8.79-android.apk",
-      "size": 150367300
+      "name": "Gen2Recomped-0.8.80-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.80/Gen2Recomped-0.8.80-android.apk",
+      "size": 150379351
      }
     ]
    }
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 983,
+   "stars": 985,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6722,
+   "stars": 6723,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
