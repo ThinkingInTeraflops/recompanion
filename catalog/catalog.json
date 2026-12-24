@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-24T05:59:00.779Z",
+ "generated": "2026-12-24T13:46:58.016Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 793,
+   "stars": 792,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4304,
+   "stars": 4305,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -1028,7 +1028,7 @@
    "packageSource": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
    "description": "A smashin' port for PC, Mac, and Linux!",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 558,
+   "stars": 557,
    "createdAt": "2026-04-04T19:48:25Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6728,
+   "stars": 6732,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
