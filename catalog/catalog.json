@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-24T22:50:21.505Z",
+ "generated": "2026-12-25T05:55:51.866Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10129,
+   "stars": 10130,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -640,10 +640,10 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 495,
+   "stars": 496,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.81",
-    "name": "0.8.81",
-    "publishedAt": "2026-12-23T16:19:47Z",
+    "tag": "v0.8.82",
+    "name": "0.8.82",
+    "publishedAt": "2026-12-25T00:38:37Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.81",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.82",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.81-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-android.apk",
-      "size": 150898098
+      "name": "Gen2Recomped-0.8.82-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-android.apk",
+      "size": 152488133
      }
     ]
    }
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4305,
+   "stars": 4307,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -1119,7 +1119,7 @@
    "packageSource": "https://github.com/samyost1/zelda3-android/releases/download/v2.0/zelda3-dualscreen.apk",
    "description": "A port of Zelda3 to Android",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 250,
+   "stars": 251,
    "createdAt": "2026-07-09T19:50:03Z",
    "match": {
     "extensions": [
@@ -1210,7 +1210,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 688,
+   "stars": 689,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
