@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-26T12:57:21.182Z",
+ "generated": "2026-12-26T21:46:03.675Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -154,7 +154,7 @@
    "repo": "Matteo842/CrashBandicoot-Launcher",
    "homepage": "https://github.com/Matteo842/CrashBandicoot-Launcher",
    "packageName": "io.github.matteo842.crashlauncher.runtime",
-   "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.0/CrashBandicoot-3.0.apk",
+   "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.1/CrashBandicoot-3.1.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 377,
@@ -180,15 +180,15 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "3.0",
-    "name": "3.0",
-    "publishedAt": "2026-12-25T19:22:10Z",
+    "tag": "3.1",
+    "name": "3.1",
+    "publishedAt": "2026-12-26T19:40:20Z",
     "prerelease": false,
-    "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/3.0",
+    "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/tag/3.1",
     "assets": [
      {
-      "name": "CrashBandicoot-3.0.apk",
-      "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.0/CrashBandicoot-3.0.apk",
+      "name": "CrashBandicoot-3.1.apk",
+      "url": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.1/CrashBandicoot-3.1.apk",
       "size": 117194561
      }
     ]
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4311,
+   "stars": 4313,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 988,
+   "stars": 989,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1166,7 +1166,7 @@
    "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-Android-v5.0.1.ports.9.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 122,
+   "stars": 123,
    "createdAt": "2026-05-23T03:45:34Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6739,
+   "stars": 6741,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
