@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-26T05:48:55.221Z",
+ "generated": "2026-12-26T12:57:21.182Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -157,7 +157,7 @@
    "packageSource": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.0/CrashBandicoot-3.0.apk",
    "description": "CrashBandicoot native pc port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 378,
+   "stars": 377,
    "createdAt": "2026-07-23T09:25:08Z",
    "match": {
     "extensions": [
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10135,
+   "stars": 10136,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 987,
+   "stars": 988,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1163,7 +1163,7 @@
    "repo": "linkzenic/2ship2harkinian-Android",
    "homepage": "https://github.com/linkzenic/2ship2harkinian-Android",
    "packageName": "com.twoshipfork.mm",
-   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-Android-v5.0.1.ports.8.apk",
+   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-Android-v5.0.1.ports.9.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 122,
@@ -1185,16 +1185,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v5.0.1.ports.8",
-    "name": "2 Ship 2 Harkinian v5.0.1.ports.8 — Touch Controls Update",
-    "publishedAt": "2026-12-17T02:24:44Z",
+    "tag": "v5.0.1.ports.9",
+    "name": "2 Ship 2 Harkinian v5.0.1.ports.9 — Android Dual Screen",
+    "publishedAt": "2026-12-26T09:04:00Z",
     "prerelease": false,
-    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.8",
+    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.9",
     "assets": [
      {
-      "name": "2Ship-Android-v5.0.1.ports.8.apk",
-      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.8/2Ship-Android-v5.0.1.ports.8.apk",
-      "size": 38722425
+      "name": "2Ship-Android-v5.0.1.ports.9.apk",
+      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-Android-v5.0.1.ports.9.apk",
+      "size": 38856649
      }
     ]
    }
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6737,
+   "stars": 6739,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
