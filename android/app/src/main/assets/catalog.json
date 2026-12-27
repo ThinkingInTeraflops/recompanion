@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-27T13:09:33.840Z",
+ "generated": "2026-12-27T22:13:20.917Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -257,7 +257,7 @@
    "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 10137,
+   "stars": 10138,
    "createdAt": "2018-08-02T17:19:01Z",
    "match": {
     "extensions": [],
@@ -640,10 +640,10 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.83/Gen2Recomped-0.8.83-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 500,
+   "stars": 501,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.82",
-    "name": "0.8.82",
-    "publishedAt": "2026-12-25T00:38:37Z",
+    "tag": "v0.8.83",
+    "name": "0.8.83",
+    "publishedAt": "2026-12-27T17:00:45Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.82",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.83",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.82-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-android.apk",
-      "size": 152488133
+      "name": "Gen2Recomped-0.8.83-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.83/Gen2Recomped-0.8.83-android.apk",
+      "size": 161330335
      }
     ]
    }
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4313,
+   "stars": 4314,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 990,
+   "stars": 989,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1163,7 +1163,7 @@
    "repo": "linkzenic/2ship2harkinian-Android",
    "homepage": "https://github.com/linkzenic/2ship2harkinian-Android",
    "packageName": "com.twoshipfork.mm",
-   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-Android-v5.0.1.ports.9.apk",
+   "packageSource": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.12/2Ship-Android-v5.0.1.ports.12.apk",
    "description": "2 Ship 2 Harkinian for Android, iPhone, iPad, and Apple TV",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 123,
@@ -1185,16 +1185,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v5.0.1.ports.9",
-    "name": "2 Ship 2 Harkinian v5.0.1.ports.9 — Android Dual Screen",
-    "publishedAt": "2026-12-26T09:04:00Z",
+    "tag": "v5.0.1.ports.12",
+    "name": "2 Ship 2 Harkinian v5.0.1.ports.12 — Dual Screen Improvements",
+    "publishedAt": "2026-12-27T21:03:27Z",
     "prerelease": false,
-    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.9",
+    "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/tag/v5.0.1.ports.12",
     "assets": [
      {
-      "name": "2Ship-Android-v5.0.1.ports.9.apk",
-      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.9/2Ship-Android-v5.0.1.ports.9.apk",
-      "size": 38856649
+      "name": "2Ship-Android-v5.0.1.ports.12.apk",
+      "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.12/2Ship-Android-v5.0.1.ports.12.apk",
+      "size": 46327517
      }
     ]
    }
@@ -1210,7 +1210,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 689,
+   "stars": 690,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6745,
+   "stars": 6748,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
