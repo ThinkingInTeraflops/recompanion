@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-31T00:02:50.507Z",
+ "generated": "2026-12-31T06:13:19.986Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -254,7 +254,7 @@
    "repo": "diasurgical/DevilutionX",
    "homepage": "https://github.com/diasurgical/DevilutionX",
    "packageName": "org.diasurgical.devilutionx",
-   "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
+   "packageSource": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-android.apk",
    "description": "Diablo build for modern operating systems",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 10153,
@@ -270,16 +270,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "1.5.5",
-    "name": "1.5.5",
-    "publishedAt": "2025-10-30T17:00:17Z",
+    "tag": "1.5.6",
+    "name": "1.5.6",
+    "publishedAt": "2026-12-31T05:09:07Z",
     "prerelease": false,
-    "url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
+    "url": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.6",
     "assets": [
      {
       "name": "devilutionx-android.apk",
-      "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk",
-      "size": 18840504
+      "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-android.apk",
+      "size": 18908436
      }
     ]
    }
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 797,
+   "stars": 798,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -640,7 +640,7 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.98/Gen2Recomped-0.8.98-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.1/Gen2Recomped-0.9.1-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
    "stars": 506,
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.8.98",
-    "name": "0.8.98",
-    "publishedAt": "2026-12-30T21:10:40Z",
+    "tag": "v0.9.1",
+    "name": "0.9.1",
+    "publishedAt": "2026-12-31T02:31:06Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.8.98",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.9.1",
     "assets": [
      {
-      "name": "Gen2Recomped-0.8.98-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.98/Gen2Recomped-0.8.98-android.apk",
-      "size": 173405789
+      "name": "Gen2Recomped-0.9.1-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.1/Gen2Recomped-0.9.1-android.apk",
+      "size": 173413931
      }
     ]
    }
@@ -692,10 +692,10 @@
    "repo": "bryanthaboi/gen1recomp",
    "homepage": "https://github.com/bryanthaboi/gen1recomp",
    "packageName": "com.theboisclub.pokemonred",
-   "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp-0.4.29-android.apk",
+   "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4320,
+   "stars": 4324,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -718,16 +718,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.4.29",
-    "name": "0.4.29",
-    "publishedAt": "2026-12-30T22:12:24Z",
+    "tag": "v0.4.31",
+    "name": "0.4.31",
+    "publishedAt": "2026-12-31T04:55:13Z",
     "prerelease": false,
-    "url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.29",
+    "url": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.31",
     "assets": [
      {
-      "name": "gen1recomp-0.4.29-android.apk",
-      "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp-0.4.29-android.apk",
-      "size": 50042861
+      "name": "gen1recomp-0.4.31-android.apk",
+      "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-android.apk",
+      "size": 50055799
      }
     ]
    }
@@ -743,7 +743,7 @@
    "packageSource": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 994,
+   "stars": 996,
    "createdAt": "2026-03-06T02:58:47Z",
    "match": {
     "extensions": [
@@ -1078,7 +1078,7 @@
    "packageSource": "https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android/releases/download/v0.94.1/SimpsonsNTSC.apk",
    "description": "Unofficial Android port of The Simpsons: Hit & Run. Requires legally owned game files. No assets included.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 231,
+   "stars": 232,
    "createdAt": "2026-05-16T11:11:33Z",
    "match": {
     "extensions": [],
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6766,
+   "stars": 6767,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
