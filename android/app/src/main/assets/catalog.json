@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2027-01-01T06:47:59.541Z",
+ "generated": "2027-01-01T19:48:04.499Z",
  "credits": "Seeded from the community Obtainium-Recomp-Decomp list (codeberg.org/BBoi34/Obtainium-Recomp-Decomp).",
  "entries": [
   {
@@ -477,7 +477,7 @@
    "packageSource": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-android.apk",
    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 797,
+   "stars": 798,
    "createdAt": "2026-08-28T18:56:34Z",
    "match": {
     "extensions": [
@@ -640,10 +640,10 @@
    "repo": "UNDERdecoded/Gen2Recomped",
    "homepage": "https://github.com/UNDERdecoded/Gen2Recomped",
    "packageName": "com.underdecodedhd.gen2recomp",
-   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.7/Gen2Recomped-0.9.7-android.apk",
+   "packageSource": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.9/Gen2Recomped-0.9.9-android.apk",
    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 509,
+   "stars": 512,
    "createdAt": "2026-08-08T23:22:45Z",
    "match": {
     "extensions": [
@@ -670,16 +670,16 @@
    "archived": false,
    "missing": false,
    "release": {
-    "tag": "v0.9.7",
-    "name": "0.9.7",
-    "publishedAt": "2027-01-01T06:23:37Z",
+    "tag": "v0.9.9",
+    "name": "0.9.9",
+    "publishedAt": "2027-01-01T08:01:15Z",
     "prerelease": false,
-    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.9.7",
+    "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/tag/v0.9.9",
     "assets": [
      {
-      "name": "Gen2Recomped-0.9.7-android.apk",
-      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.7/Gen2Recomped-0.9.7-android.apk",
-      "size": 227475613
+      "name": "Gen2Recomped-0.9.9-android.apk",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.9/Gen2Recomped-0.9.9-android.apk",
+      "size": 227474018
      }
     ]
    }
@@ -695,7 +695,7 @@
    "packageSource": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-android.apk",
    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 4327,
+   "stars": 4332,
    "createdAt": "2026-07-18T00:29:27Z",
    "match": {
     "extensions": [
@@ -1210,7 +1210,7 @@
    "packageSource": "https://github.com/Waterdish/Shipwright-Android/releases/download/v9.0.2P2/soh.apk",
    "description": "Ship of Harkinian Android Port",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 691,
+   "stars": 692,
    "createdAt": "2023-10-15T18:33:35Z",
    "match": {
     "extensions": [
@@ -1254,7 +1254,7 @@
    "packageSource": "https://github.com/samyost1/tmc-android/releases/download/v1.2/tmc-dual-screen-v1.2.apk",
    "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 219,
+   "stars": 218,
    "createdAt": "2026-07-26T10:33:34Z",
    "match": {
     "extensions": [
@@ -1342,7 +1342,7 @@
    "packageSource": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
    "description": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
    "requires": "Your own copy of the original game. The project page explains which files it needs.",
-   "stars": 6771,
+   "stars": 6774,
    "createdAt": "2025-11-30T01:27:51Z",
    "match": {
     "extensions": [
